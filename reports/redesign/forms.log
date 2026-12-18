@@ -1,0 +1,5 @@
+
+> forms
+> node tests/forms.mjs
+
+PASS filesystem persistence, 3 test notifications, private images, pending review, failed dispatch, invalid values, honeypot, rate and file checks

@@ -14,6 +14,7 @@ function Viewer(props) {
   const [sel, choose] = useState(0),
     [state, set] = useState('idle'),
     [amount, expand] = useState(0),
+    [photoSelection, selectPhoto] = useState(0),
     el = useRef(),
     api = useRef()
   const list = parts.map((p) => services.find((s) => s.id === p.serviceId)),
@@ -28,6 +29,9 @@ function Viewer(props) {
   const active = state === 'ready' || state === 'loading'
   useEffect(() => {
     if (!active) return
+    const stage = el.current
+    stage.focus({ preventScroll: true })
+    stage.scrollIntoView({ block: 'center', behavior: 'instant' })
     const controller = new AbortController(),
       fail = () => {
         if (!controller.signal.aborted) set('fallback')
@@ -61,6 +65,8 @@ function Viewer(props) {
         )}
         <PhotoExplorer
           {...props}
+          index={photoSelection}
+          set={selectPhoto}
           canOpen={state === 'idle'}
           open={() => {
             choose(0)
@@ -105,7 +111,7 @@ function Viewer(props) {
         </div>
         <div className="viewer">
           <div>
-            <div className="stage" ref={el}>
+            <div className="stage" ref={el} tabIndex={-1} role="group" aria-label={links[mode].title}>
               {!ready && <Photo image={s.photos[0]} />}
               {!product &&
                 parts.map((p, i) => (
@@ -309,8 +315,8 @@ function Studio({ services, l, finishes }) {
         ) : (
           <p>
             {t(
-              'Rəng və istiqamət seçimləri təsdiq gözləyir. İndilik xidmət üzrə sorğu göndərə bilərsiniz.',
-              'Finishes and orientations await approval. You can enquire about the service now.',
+              'Rəng və panel istiqaməti ilə bağlı istəklərinizi sorğuda qeyd edin.',
+              'Include your preferred colour and panel orientation in the project message.',
             )}
           </p>
         )}

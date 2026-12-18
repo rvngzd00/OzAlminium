@@ -62,7 +62,7 @@ function Detail({ item: r, data: d, l, t, path }) {
         </div>
       ) : (
         <>
-          <Gallery photos={r.photos} l={l} />
+          <Gallery visual={r.visual} photos={r.photos} l={l} />
           <div className="detail context">
             <div>
               <span className="eyebrow">{t('Ünvan', 'Location')}</span>
@@ -195,11 +195,12 @@ export function Body(ctx) {
       mode={n}
       services={services}
       showroom={d.showroom}
-      projects={projects.map(({ path, title, photos, serviceIds }) => ({
+      projects={projects.map(({ path, title, photos, serviceIds, visual }) => ({
         path,
         title,
         photo: photos[0],
         serviceIds,
+        visual,
       }))}
       links={links}
       finishes={d.finishes}

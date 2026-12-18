@@ -38,7 +38,11 @@ try {
       await p.setInputFiles('[type=file]', 'public/profile.webp')
     }
     await p.check('[name=consent]')
-    const response = p.waitForResponse((r) => r.url()===host+'/api/'+(kind==='review'?'reviews':'inquiries')&&r.request().method()==='POST')
+    const response = p.waitForResponse(
+      (r) =>
+        r.url() === host + '/api/' + (kind === 'review' ? 'reviews' : 'inquiries') &&
+        r.request().method() === 'POST',
+    )
     await p.click('[type=submit]')
     const r = await response,
       body = await r.json()

@@ -80,7 +80,8 @@ for (const engine of process.env.QA_FIREFOX ? [chromium, webkit, firefox] : [chr
           ) {
             await p.waitForTimeout(100)
             await p.screenshot({
-              path: 'reports/redesign/screens/' + (path.split('/').at(-1) || 'home') + '-' + width + '.jpg',
+              path:
+                'reports/redesign/screens/' + (path.split('/').at(-1) || 'home') + '-' + width + '.jpg',
               quality: 90,
             })
           }

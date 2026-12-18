@@ -153,14 +153,21 @@
   background: #0d191ff5;
   color: white;
   width: 100%;
-  padding: 5vw;
+  padding: 68px 4vw 78px;
+}
+.gallery dialog picture {
+  background: transparent;
+  height: 100%;
+  max-height: none;
 }
 .gallery dialog img {
+  max-height: none;
   width: 100%;
   height: 100%;
   object-fit: contain;
 }
-.gallery dialog button {
+.gallery dialog > button {
+  width: 44px;
   position: absolute;
   top: 15px;
   right: 20px;
@@ -511,7 +518,7 @@ footer .between:last-child {
     flex-direction: column;
   }
   .gallery dialog {
-    padding: 5px;
+    padding: 62px 5px 78px;
   }
   .partners {
     padding: 38px 0 24px;
@@ -809,9 +816,79 @@ footer .between:last-child {
     aspect-ratio: 1.4;
   }
 }
-.track:focus-visible>div{animation-play-state:paused}
-.mark[aria-pressed=true] svg{color:#122831}
-.vista[data-photo="sea-breeze-marina-village-71"] img{object-position:37% 40%}
-@media(min-width:700px){
-.hero:after{background:linear-gradient(90deg,rgba(8,20,26,.76),rgba(8,20,26,.55) 46%,rgba(8,20,26,.05) 83%),linear-gradient(180deg,rgba(8,18,23,.7),transparent 30%,transparent 56%,rgba(6,15,20,.78))}
+.track:focus-visible > div {
+  animation-play-state: paused;
+}
+.mark[aria-pressed='true'] svg {
+  color: #122831;
+}
+.vista[data-photo='sea-breeze-marina-village-71'] img {
+  object-position: 37% 40%;
+}
+
+.photo {
+  position: relative;
+}
+.visualTag {
+  position: absolute;
+  left: 15px;
+  bottom: 15px;
+  color: white;
+  font: 500 11px/1.4 var(--font-technical);
+  background: #10242edd;
+  padding: 7px 12px;
+}
+.lead + .experience {
+  padding-top: 32px;
+}
+.lab + .cta {
+  border-top: 1px solid var(--line);
+}
+.lab .row[aria-pressed='true']:hover {
+  color: white;
+}
+@media (max-width: 699px) {
+  .lab .sectionHead {
+    gap: 12px;
+  }
+  .lead + .experience {
+    padding-top: 0;
+  }
+  .reviewNav {
+    gap: 12px;
+  }
+}
+
+.gallery dialog .fullscreenNav {
+  position: absolute;
+  inset: auto 0 18px;
+  display: flex;
+  justify-content: center;
+  gap: 12px;
+}
+.fullscreenNav .circle {
+  border-color: white;
+  background: #122831d9;
+}
+.fullscreenNav .circle:hover {
+  color: var(--ink);
+  background: white;
+}
+@media (max-width: 699px) {
+  .servicesBand .catalog > div {
+    width: 100%;
+  }
+}
+@media (min-width: 700px) and (max-width: 940px) {
+  .hero:after {
+    background:
+      linear-gradient(90deg, rgba(8, 20, 26, 0.76), rgba(8, 20, 26, 0.53) 60%, rgba(8, 20, 26, 0.15)),
+      linear-gradient(
+        180deg,
+        rgba(8, 18, 23, 0.68),
+        transparent 30%,
+        transparent 56%,
+        rgba(6, 15, 20, 0.78)
+      );
+  }
 }

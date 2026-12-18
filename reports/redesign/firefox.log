@@ -1,0 +1,50 @@
+
+> responsive
+> node tests/responsive.mjs
+
+{ engine: 'chromium', version: '159.0.8154.108', count: 760 } 0 []
+{ engine: 'webkit', version: '27.2', count: 36 } 0 []
+node:internal/modules/run_main:123
+    triggerUncaughtException(
+    ^
+
+browserType.launch: Failed to launch the browser process.
+Browser logs:
+
+<launching> /Users/rvngzd00/Library/Caches/ms-playwright/firefox-1589/firefox/Nightly.app/Contents/MacOS/firefox -no-remote -headless -profile /var/folders/tl/5bp3lsgj7hdgtkzb1cnhmz500000gn/T/playwright_firefoxdev_profile-hjBdaN -juggler-pipe -silent
+<launched> pid=19528
+[pid=19528][err] *** You are running in headless mode.
+[pid=19528][err] Could not find profile folder.
+[pid=19528] <process did exit: exitCode=1, signal=null>
+[pid=19528] starting temporary directories cleanup
+Call log:
+[2m  - <launching> /Users/rvngzd00/Library/Caches/ms-playwright/firefox-1589/firefox/Nightly.app/Contents/MacOS/firefox -no-remote -headless -profile /var/folders/tl/5bp3lsgj7hdgtkzb1cnhmz500000gn/T/playwright_firefoxdev_profile-hjBdaN -juggler-pipe -silent[22m
+[2m  - <launched> pid=19528[22m
+[2m  - [pid=19528][err] *** You are running in headless mode.[22m
+[2m  - [pid=19528][err] Could not find profile folder.[22m
+[2m  - [pid=19528] <process did exit: exitCode=1, signal=null>[22m
+[2m  - [pid=19528] starting temporary directories cleanup[22m
+[2m  - [pid=19528] <gracefully close start>[22m
+[2m  - [pid=19528] <kill>[22m
+[2m  - [pid=19528] <skipped force kill spawnedProcess.killed=false processClosed=true>[22m
+[2m  - [pid=19528] finished temporary directories cleanup[22m
+[2m  - [pid=19528] <gracefully close end>[22m
+
+    at /Users/rvngzd00/Desktop/ozAlminium/tests/responsive.mjs:22:26 {
+  log: [
+    '  - <launching> /Users/rvngzd00/Library/Caches/ms-playwright/firefox-1589/firefox/Nightly.app/Contents/MacOS/firefox -no-remote -headless -profile /var/folders/tl/5bp3lsgj7hdgtkzb1cnhmz500000gn/T/playwright_firefoxdev_profile-hjBdaN -juggler-pipe -silent',
+    '  - <launched> pid=19528',
+    '  - [pid=19528][err] *** You are running in headless mode.',
+    '  - [pid=19528][err] Could not find profile folder.',
+    '  - [pid=19528] <process did exit: exitCode=1, signal=null>',
+    '  - [pid=19528] starting temporary directories cleanup',
+    '  - [pid=19528] <gracefully close start>',
+    '  - [pid=19528] <kill>',
+    '  - [pid=19528] <skipped force kill spawnedProcess.killed=false processClosed=true>',
+    '  - [pid=19528] finished temporary directories cleanup',
+    '  - [pid=19528] <gracefully close end>'
+  ],
+  name: 'Error'
+}
+
+Node.js v22.23.2

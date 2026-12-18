@@ -77,6 +77,7 @@ export function Index({ l, records, groups, projects = false, compact = false })
             <a key={p.id} href={p.path}>
               <div className="photo">
                 <Photo image={p.photos[0]} sizes="(max-width:700px) 100vw, 88vw" />
+                {p.visual && <span className="visualTag">{t('Layihə vizualı', 'Project visual')}</span>}
               </div>
               <div className="between">
                 <h3>{p.title}</h3>
@@ -120,7 +121,7 @@ export function Index({ l, records, groups, projects = false, compact = false })
     </div>
   )
 }
-export function Gallery({ photos, l }) {
+export function Gallery({ photos, l, visual }) {
   const [index, set] = useState(0),
     dialog = useRef(),
     start = useRef(),
@@ -153,9 +154,24 @@ export function Gallery({ photos, l }) {
           <Icon name="close" />
         </button>
         <Photo image={photos[index]} sizes="100vw" />
+        {photos.length > 1 && (
+          <div className="fullscreenNav">
+            {[-1, 1].map((n) => (
+              <button
+                key={n}
+                className="circle"
+                aria-label={n === 1 ? t('Növbəti', 'Next') : t('Əvvəlki', 'Previous')}
+                onClick={() => move(n)}
+              >
+                <Icon name={n === 1 ? 'arrow' : 'back'} />
+              </button>
+            ))}
+          </div>
+        )}
       </dialog>
       <figcaption className="between">
         <span aria-live="polite">
+          {visual && t('Layihə vizualı · ', 'Project visual · ')}
           {number(index + 1)} / {number(photos.length)}　{photos[index].alt}
         </span>
         {photos.length > 1 && (

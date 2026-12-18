@@ -1,8 +1,8 @@
 import { Document, NodeIO } from '@gltf-transform/core'
 import { EXTMeshoptCompression } from '@gltf-transform/extensions'
 import { MeshoptEncoder } from 'meshoptimizer/encoder'
-import {Shape,Path,ExtrudeGeometry,BoxGeometry, Color, Vector3, OrthographicCamera } from 'three'
-import { mergeGeometries,mergeVertices } from 'three/examples/jsm/utils/BufferGeometryUtils.js'
+import { Shape, Path, ExtrudeGeometry, BoxGeometry, Color, Vector3, OrthographicCamera } from 'three'
+import { mergeGeometries, mergeVertices } from 'three/examples/jsm/utils/BufferGeometryUtils.js'
 import { zones, profile } from '../lib/hotspots.js'
 import sharp from 'sharp'
 import fs from 'node:fs'
@@ -26,23 +26,29 @@ for (const kind of ['building', 'building-mobile', 'profile']) {
   if (product) {
     // Preserve the illustrative box section and model units. A continuous
     // perimeter gives the cut ends and inner walls a clean highlight.
-    function perimeter(path,x,y,r) {
-      path.moveTo(-x+r,-y)
-      path.lineTo(x-r,-y)
-      path.quadraticCurveTo(x,-y,x,-y+r)
-      path.lineTo(x,y-r)
-      path.quadraticCurveTo(x,y,x-r,y)
-      path.lineTo(-x+r,y)
-      path.quadraticCurveTo(-x,y,-x,y-r)
-      path.lineTo(-x,-y+r)
-      path.quadraticCurveTo(-x,-y,-x+r,-y)
+    function perimeter(path, x, y, r) {
+      path.moveTo(-x + r, -y)
+      path.lineTo(x - r, -y)
+      path.quadraticCurveTo(x, -y, x, -y + r)
+      path.lineTo(x, y - r)
+      path.quadraticCurveTo(x, y, x - r, y)
+      path.lineTo(-x + r, y)
+      path.quadraticCurveTo(-x, y, -x, y - r)
+      path.lineTo(-x, -y + r)
+      path.quadraticCurveTo(-x, -y, -x + r, -y)
       return path
     }
-    const contour=perimeter(new Shape(),1,1.34,.09)
-    contour.holes.push(perimeter(new Path(),.9,1.24,.05))
-    const extrusion=new ExtrudeGeometry(contour,{depth:7.08,bevelSegments:4,bevelSize:.01,bevelThickness:.01,curveSegments:8})
-    extrusion.translate(0,0,-3.54)
-    sections[profile[0].node]={[metal]:[mergeVertices(extrusion)]}
+    const contour = perimeter(new Shape(), 1, 1.34, 0.09)
+    contour.holes.push(perimeter(new Path(), 0.9, 1.24, 0.05))
+    const extrusion = new ExtrudeGeometry(contour, {
+      depth: 7.08,
+      bevelSegments: 4,
+      bevelSize: 0.01,
+      bevelThickness: 0.01,
+      curveSegments: 8,
+    })
+    extrusion.translate(0, 0, -3.54)
+    sections[profile[0].node] = { [metal]: [mergeVertices(extrusion)] }
   } else {
     box(-1, frame, 0, -0.08, 0, 7.94, 5.02, 3.84)
     for (let i = 0; i < 4; i++) box(-1, stone, 0, -2.61 + i * 1.73, 0, 8.35, 0.2, 4.52)

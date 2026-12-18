@@ -12,47 +12,5 @@ PASS WebGL, presets, touch, keyboard and disposal profile
 PASS selection to inquiry, validation and contact links
 PASS motion, unavailable WebGL, failed model
 PASS JS-disabled service and project content
-AXE [
-  [
-    '/az',
-    'color-contrast',
-    [ '.active.row[href$="aluminium-facade"] > span' ],
-    'Fix any of the following:\n' +
-      '  Element has insufficient color contrast of 4.33 (foreground color: #a15a36, background color: #edeae3, font size: 13.5pt (18px), font weight: normal). Expected contrast ratio of 4.5:1'
-  ],
-  [
-    '/az',
-    'scrollable-region-focusable',
-    [ '.track' ],
-    'Fix any of the following:\n' +
-      '  Element should have focusable content\n' +
-      '  Element should be focusable'
-  ],
-  [
-    '/az/about',
-    'scrollable-region-focusable',
-    [ '.track' ],
-    'Fix any of the following:\n' +
-      '  Element should have focusable content\n' +
-      '  Element should be focusable'
-  ]
-]
+AXE []
 CONSOLE []
-node:internal/modules/run_main:123
-    triggerUncaughtException(
-    ^
-
-AssertionError [ERR_ASSERTION]: The expression evaluated to a falsy value:
-
-  assert(!errs.length && !violations.length)
-
-    at file:///Users/rvngzd00/Desktop/ozAlminium/tests/browser.mjs:185:3 {
-  generatedMessage: true,
-  code: 'ERR_ASSERTION',
-  actual: false,
-  expected: true,
-  operator: '==',
-  diff: 'simple'
-}
-
-Node.js v22.23.2

@@ -34,6 +34,7 @@ body {
   background: var(--sheet);
   color: var(--ink);
   font: 400 16px/1.5 var(--font-body);
+  font-optical-sizing: none;
 }
 a {
   color: inherit;
@@ -347,7 +348,7 @@ dialog {
 dialog::backdrop {
   background: #152c4066;
 }
-dialog button {
+header dialog button {
   display: flex;
   width: 44px;
   margin-left: auto;
@@ -458,7 +459,7 @@ dialog[open],
 }
 .vista img {
   transition: transform 9s linear;
-  object-position: 55% 37%;
+  object-position: 55% 0;
   filter: saturate(0.8);
 }
 .vista.active img {
@@ -467,10 +468,10 @@ dialog[open],
 .hero:after {
   content: '';
   background:
-    linear-gradient(90deg, rgba(8, 20, 26, 0.76), rgba(8, 20, 26, 0.47) 36%, rgba(8, 20, 26, 0.05) 80%),
+    linear-gradient(90deg, rgba(8, 20, 26, 0.76), rgba(8, 20, 26, 0.55) 46%, rgba(8, 20, 26, 0.05) 83%),
     linear-gradient(
       180deg,
-      rgba(8, 18, 23, 0.5),
+      rgba(8, 18, 23, 0.7),
       transparent 30%,
       transparent 56%,
       rgba(6, 15, 20, 0.78)
@@ -480,9 +481,9 @@ dialog[open],
   max-width: max-content;
 }
 .intro h1 {
-  font-size: clamp(64px, 6.8vw, 114px);
+  font-size: clamp(54px, 6.35vw, 110px);
   font-weight: 420;
-  letter-spacing: -0.061em;
+  letter-spacing: -0.043em;
   line-height: 1.04;
   animation: appear 0.7s var(--ease);
 }
@@ -490,6 +491,7 @@ dialog[open],
   display: block;
   color: #f7ecdb;
   font-size: 1.045em;
+  letter-spacing: -0.04em;
 }
 .intro .eyebrow {
   color: white;
@@ -679,14 +681,14 @@ dialog[open],
     justify-content: flex-end;
   }
   .hero:after {
-    background: linear-gradient(180deg, #091821a3, transparent 23%, #0918218a 46%, #08151bee);
+    background: linear-gradient(180deg, #091821bf, transparent 23%, #09182185 44%, #08151bee);
   }
   .vista img {
-    object-position: 56% 50%;
+    object-position: 68% 50%;
   }
   .intro h1 {
     font-size: 9.55vw;
-    letter-spacing: -0.06em;
+    letter-spacing: -0.043em;
   }
   .intro em {
     font-size: 1.17em;
@@ -1374,40 +1376,5 @@ fieldset {
     animation: none !important;
     transition: none !important;
     scroll-behavior: auto !important;
-  }
-}
-body {
-  font-optical-sizing: none;
-}
-.intro h1 {
-  letter-spacing: -0.043em;
-  font-size: clamp(54px, 6.35vw, 110px);
-}
-.intro em {
-  letter-spacing: -0.04em;
-}
-.vista img {
-  object-position: 55% 0;
-}
-.hero:after {
-  background:
-    linear-gradient(90deg, rgba(8, 20, 26, 0.77), rgba(8, 20, 26, 0.49) 42%, rgba(8, 20, 26, 0.04) 83%),
-    linear-gradient(
-      180deg,
-      rgba(8, 18, 23, 0.68),
-      transparent 30%,
-      transparent 56%,
-      rgba(6, 15, 20, 0.78)
-    );
-}
-@media (max-width: 699px) {
-  .vista img {
-    object-position: 68% 50%;
-  }
-  .hero:after {
-    background: linear-gradient(180deg, #091821bf, transparent 23%, #09182185 44%, #08151bee);
-  }
-  .intro h1 {
-    font-size: 9.55vw;
   }
 }

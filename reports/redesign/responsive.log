@@ -2,23 +2,5 @@
 > responsive
 > node tests/responsive.mjs
 
-{ engine: 'chromium', version: '159.0.8154.108', count: 760 } 380 [["chromium","az","",320,{"overflow":false,"bad":["wrap between top","stepper"]}],["chromium","az","",360,{"overflow":false,"bad":["wrap between top","stepper"]}],["chromium","az","",390,{"overflow":false,"bad":["wrap between top","stepper"]}],["chromium","az","",430,{"overflow":false,"bad":["wrap between top","stepper"]}],["chromium","az","",640,{"overflow":false,"bad":["wrap between top","stepper"]}]]
-{ engine: 'webkit', version: '27.2', count: 36 } 398 [["chromium","az","",320,{"overflow":false,"bad":["wrap between top","stepper"]}],["chromium","az","",360,{"overflow":false,"bad":["wrap between top","stepper"]}],["chromium","az","",390,{"overflow":false,"bad":["wrap between top","stepper"]}],["chromium","az","",430,{"overflow":false,"bad":["wrap between top","stepper"]}],["chromium","az","",640,{"overflow":false,"bad":["wrap between top","stepper"]}]]
-node:internal/modules/run_main:123
-    triggerUncaughtException(
-    ^
-
-AssertionError [ERR_ASSERTION]: Expected values to be strictly equal:
-
-398 !== 0
-
-    at file:///Users/rvngzd00/Desktop/ozAlminium/tests/responsive.mjs:96:8 {
-  generatedMessage: true,
-  code: 'ERR_ASSERTION',
-  actual: 398,
-  expected: 0,
-  operator: 'strictEqual',
-  diff: 'simple'
-}
-
-Node.js v22.23.2
+{ engine: 'chromium', version: '159.0.8154.108', count: 760 } 0 []
+{ engine: 'webkit', version: '27.2', count: 36 } 0 []

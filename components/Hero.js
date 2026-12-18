@@ -33,7 +33,7 @@ export default function Hero({ l, slides }) {
         'Sea Breeze Marina Village layihəsinin fasadlarını və memarlıq detallarını kəşf edin.',
         'Explore the façades and architectural details of Sea Breeze Marina Village.',
       ),
-      t('Marina Village', 'Marina Village'),
+      t('Layihəni kəşf et', 'Explore project'),
       'projects/sea-breeze-marina-village',
     ],
   }[current.id] || [
@@ -102,7 +102,8 @@ export default function Hero({ l, slides }) {
       {slides.map((slide, i) => (
         <div
           key={slide.id}
-          data-photo={slide.id} className={'vista ' + (i === index ? 'active' : '')}
+          data-photo={slide.id}
+          className={'vista ' + (i === index ? 'active' : '')}
           aria-hidden={i !== index}
         >
           <Photo image={slide} priority={i === 0} sizes="(max-width: 700px) 1100px, 100vw" />
@@ -121,7 +122,9 @@ export default function Hero({ l, slides }) {
               {copy[3]}
             </Action>
             <Action href={'/' + l + '/projects'} plain icon={false}>
-              {current.id==='sea-breeze-marina-village-71'?t('Bütün layihələr','All projects'):t('Layihələrə bax', 'View projects')}
+              {current.id === 'sea-breeze-marina-village-71'
+                ? t('Bütün layihələr', 'All projects')
+                : t('Layihələrə bax', 'View projects')}
             </Action>
           </div>
         </div>

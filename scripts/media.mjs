@@ -109,3 +109,5 @@ for (const width of [720, 880, 1200, 1672])
   }
 files.push(art)
 fs.writeFileSync('cms/media.json', JSON.stringify(files, null, 2))
+
+await import('./showroom.mjs')

@@ -7,37 +7,47 @@ import { MeshoptDecoder } from 'meshoptimizer/decoder'
 // bore from both cut ends, and vary roughness along the extrusion direction.
 function brushedSection(mesh) {
   const mat = mesh.material
-  mat.metalness = .92
-  mat.roughness = .3
+  mat.metalness = 0.92
+  mat.roughness = 0.3
   mat.color.setHex(0xc3cbd2)
   mesh.geometry.computeBoundingBox()
-  const end=mesh.geometry.boundingBox.max.z
-  mat.onBeforeCompile=shader=>{
-    shader.uniforms.cutEnd={value:end}
-    shader.vertexShader='varying vec3 localPos; varying float inward;\n'+shader.vertexShader.replace(
-      '#include <begin_vertex>',
-      `#include <begin_vertex>
+  const end = mesh.geometry.boundingBox.max.z
+  mat.onBeforeCompile = (shader) => {
+    shader.uniforms.cutEnd = { value: end }
+    shader.vertexShader =
+      'varying vec3 localPos; varying float inward;\n' +
+      shader.vertexShader.replace(
+        '#include <begin_vertex>',
+        `#include <begin_vertex>
        localPos = position;
-       inward = -dot(position.xy,normal.xy);`
-    )
-    shader.fragmentShader='varying vec3 localPos; varying float inward; uniform float cutEnd;\n'+shader.fragmentShader
-      .replace('#include <roughnessmap_fragment>',`#include <roughnessmap_fragment>
+       inward = -dot(position.xy,normal.xy);`,
+      )
+    shader.fragmentShader =
+      'varying vec3 localPos; varying float inward; uniform float cutEnd;\n' +
+      shader.fragmentShader
+        .replace(
+          '#include <roughnessmap_fragment>',
+          `#include <roughnessmap_fragment>
       float grain=fract(sin(dot(localPos.xy,vec2(417.1,831.7))) * 4218.47);
-      roughnessFactor += (grain - .5) * .095;`)
-      .replace('#include <aomap_fragment>',`#include <aomap_fragment>
+      roughnessFactor += (grain - .5) * .095;`,
+        )
+        .replace(
+          '#include <aomap_fragment>',
+          `#include <aomap_fragment>
       float depth = max(0., cutEnd-abs(localPos.z));
       float exposure=mix(1.,.04+.48*exp(-2.2*depth),smoothstep(.0,.4,inward));
       reflectedLight.indirectDiffuse *= exposure;
       reflectedLight.indirectSpecular *= exposure;
       reflectedLight.directDiffuse *= exposure;
-      reflectedLight.directSpecular *= exposure;`)
+      reflectedLight.directSpecular *= exposure;`,
+        )
   }
 }
 
 export async function mount(el, file, parts, choose, fail, signal) {
   const bytes = await fetch(file, { signal })
   if (!bytes.ok) throw Error('model')
-  const { scene:root } = await new GLTFLoader()
+  const { scene: root } = await new GLTFLoader()
     .setMeshoptDecoder(MeshoptDecoder)
     .parseAsync(await bytes.arrayBuffer(), '/')
   // The GLTF root is a Group. Three reads IBL and background from a Scene.
@@ -70,22 +80,27 @@ export async function mount(el, file, parts, choose, fail, signal) {
   scene.environment = environment.texture
   renderer.toneMapping = T.ACESFilmicToneMapping
   const isProfile = file === '/profile.glb'
-  if(isProfile)root.traverse(o=>{if(o.isMesh)brushedSection(o)})
-  scene.environmentIntensity=isProfile?1:.52
+  if (isProfile)
+    root.traverse((o) => {
+      if (o.isMesh) brushedSection(o)
+    })
+  scene.environmentIntensity = isProfile ? 1 : 0.52
   let animation,
     progress = 0
   el.prepend(canvas)
-  const cam = isProfile?new T.PerspectiveCamera(28,1,.1,80):new T.OrthographicCamera(-6, 6, 4.35, -4.35, 0.1, 80)
+  const cam = isProfile
+    ? new T.PerspectiveCamera(28, 1, 0.1, 80)
+    : new T.OrthographicCamera(-6, 6, 4.35, -4.35, 0.1, 80)
   cam.position.set(8, 6, 14)
   if (isProfile) {
-    cam.position.set(11,6,12)
-    cam.zoom=1.18
+    cam.position.set(11, 6, 12)
+    cam.zoom = 1.18
   }
   const controls = new OrbitControls(cam, canvas)
   controls.enablePan = false
   controls.enableDamping = false
-  controls.minDistance=7
-  controls.maxDistance=30
+  controls.minDistance = 7
+  controls.maxDistance = 30
   controls.minZoom = 0.72
   controls.maxZoom = 3
   const light = new T.DirectionalLight(0xffefd9, 2.4)
@@ -108,7 +123,7 @@ export async function mount(el, file, parts, choose, fail, signal) {
       h = el.clientHeight
     if (!w || !h) return
     const x = Math.max(6, (4.35 * w) / h)
-    if(isProfile)cam.aspect=w/h
+    if (isProfile) cam.aspect = w / h
     else Object.assign(cam, { left: -x, right: x, top: (x * h) / w, bottom: (-x * h) / w })
     cam.updateProjectionMatrix()
     renderer.setSize(w, h, false)

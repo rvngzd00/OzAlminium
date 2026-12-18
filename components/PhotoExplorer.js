@@ -97,12 +97,13 @@ export default function PhotoExplorer({
   showroom,
   links,
   open,
+  index,
+  set,
   canOpen,
   assembly,
 }) {
   const t = dual(l),
-    product = mode === 5,
-    [index, set] = useState(0)
+    product = mode === 5
   const building = projects.find((p) => p.path.endsWith('xetai-dost-merkezi'))
   const parts = product
     ? [
@@ -123,7 +124,9 @@ export default function PhotoExplorer({
       ].map(([n, x, y]) => ({ s: services[n], x, y }))
   if (!parts.length) return <Action href={links[8].href}>{links[8].title}</Action>
   const { s, gallery, x, y } = parts[index]
-  const example = projects.find((p) => p !== building && p.serviceIds.includes(s.id) && p.photo)
+  const example = projects.find(
+    (p) => !p.visual && p !== building && p.serviceIds.includes(s.id) && p.photo,
+  )
   return (
     <section className="lab">
       <div className="wrap">

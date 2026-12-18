@@ -53,7 +53,13 @@ export function Partners({ logos, l }) {
           <Icon name={paused ? 'play' : 'pause'} size={18} />
         </button>
       </div>
-      <div className="track" tabIndex={0} role="group" aria-label={t("Tərəfdaşlarımız","Our partners")} data-paused={paused}>
+      <div
+        className="track"
+        tabIndex={0}
+        role="group"
+        aria-label={t('Tərəfdaşlarımız', 'Our partners')}
+        data-paused={paused}
+      >
         {[0, 1].map((n) => (
           <div key={n} aria-hidden={!!n}>
             {logos.map(({ name, src }) => (
