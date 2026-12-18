@@ -1,0 +1,7 @@
+
+> form-browser
+> node tests/form-browser.mjs
+
+PASS browser to local durable storage and test mail contact filesystem
+PASS browser to local durable storage and test mail project filesystem
+PASS browser to local durable storage and test mail review filesystem

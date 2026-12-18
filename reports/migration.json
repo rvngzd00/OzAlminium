@@ -1,0 +1,330 @@
+{
+  "services": 18,
+  "projects": 11,
+  "partners": 10,
+  "withheldTestimonials": 4,
+  "withheldClaims": {
+    "experience_years": "9",
+    "completed_projects": "90+",
+    "employees": "100+",
+    "status": "Source claims; owner approval required."
+  },
+  "localLegacy": 65,
+  "servicePhotos": 18,
+  "projectImages": 20,
+  "approvedPhotos": 0,
+  "variants": 200,
+  "previewImages": 196,
+  "rows": [
+    {
+      "id": "facade-works",
+      "sourceUrl": "https://ozaluminum.az/az/service/facade-works",
+      "az": "draft",
+      "en": "translation-pending",
+      "sourceMedia": [
+        "facade-works-18"
+      ],
+      "sourceMatch": true
+    },
+    {
+      "id": "aluminum-windows-and-doors",
+      "sourceUrl": "https://ozaluminum.az/az/service/aluminum-windows-and-doors",
+      "az": "draft",
+      "en": "translation-pending",
+      "sourceMedia": [
+        "aluminum-windows-and-doors-2"
+      ],
+      "sourceMatch": true
+    },
+    {
+      "id": "partition-systems",
+      "sourceUrl": "https://ozaluminum.az/az/service/partition-systems",
+      "az": "draft",
+      "en": "translation-pending",
+      "sourceMedia": [
+        "partition-systems-3"
+      ],
+      "sourceMatch": true
+    },
+    {
+      "id": "acp-works",
+      "sourceUrl": "https://ozaluminum.az/az/service/acp-works",
+      "az": "draft",
+      "en": "translation-pending",
+      "sourceMedia": [
+        "acp-works-4"
+      ],
+      "sourceMatch": true
+    },
+    {
+      "id": "porcelain-stoneware-facades",
+      "sourceUrl": "https://ozaluminum.az/az/service/porcelain-stoneware-facades",
+      "az": "draft",
+      "en": "translation-pending",
+      "sourceMedia": [
+        "porcelain-stoneware-facades-19"
+      ],
+      "sourceMatch": true
+    },
+    {
+      "id": "aluminium-facade",
+      "sourceUrl": "https://ozaluminum.az/az/service/aluminium-cebhe",
+      "az": "draft",
+      "en": "translation-pending",
+      "sourceMedia": [
+        "aluminium-facade-48"
+      ],
+      "sourceMatch": true
+    },
+    {
+      "id": "sliding-systems",
+      "sourceUrl": "https://ozaluminum.az/az/service/surgu",
+      "az": "draft",
+      "en": "translation-pending",
+      "sourceMedia": [
+        "sliding-systems-49"
+      ],
+      "sourceMatch": true
+    },
+    {
+      "id": "skylight",
+      "sourceUrl": "https://ozaluminum.az/az/service/skylight",
+      "az": "draft",
+      "en": "translation-pending",
+      "sourceMedia": [
+        "skylight-50"
+      ],
+      "sourceMatch": true
+    },
+    {
+      "id": "aluminium-sheets",
+      "sourceUrl": "https://ozaluminum.az/az/service/aluminium-lovhe",
+      "az": "draft",
+      "en": "translation-pending",
+      "sourceMedia": [
+        "aluminium-sheets-51"
+      ],
+      "sourceMatch": true
+    },
+    {
+      "id": "travertine-cladding",
+      "sourceUrl": "https://ozaluminum.az/az/service/travertine-uzlemeleri",
+      "az": "draft",
+      "en": "translation-pending",
+      "sourceMedia": [
+        "travertine-cladding-52"
+      ],
+      "sourceMatch": true
+    },
+    {
+      "id": "aluminium-railings",
+      "sourceUrl": "https://ozaluminum.az/az/service/aluminium-meheccerler",
+      "az": "draft",
+      "en": "translation-pending",
+      "sourceMedia": [
+        "aluminium-railings-53"
+      ],
+      "sourceMatch": true
+    },
+    {
+      "id": "decorative-box-profiles",
+      "sourceUrl": "https://ozaluminum.az/az/service/dekorative-qutu-profilleri",
+      "az": "draft",
+      "en": "translation-pending",
+      "sourceMedia": [
+        "decorative-box-profiles-54"
+      ],
+      "sourceMatch": true
+    },
+    {
+      "id": "terra-cotta-works",
+      "sourceUrl": "https://ozaluminum.az/az/service/terra-cotta-isleri",
+      "az": "draft",
+      "en": "translation-pending",
+      "sourceMedia": [
+        "terra-cotta-works-55"
+      ],
+      "sourceMatch": true
+    },
+    {
+      "id": "sun-breakers",
+      "sourceUrl": "https://ozaluminum.az/az/service/gunes-qiricilar",
+      "az": "needs-owner-input",
+      "en": "translation-pending",
+      "sourceMedia": [
+        "sun-breakers-59"
+      ],
+      "sourceMatch": true
+    },
+    {
+      "id": "c60-system",
+      "sourceUrl": "https://ozaluminum.az/az/service/c60-sistemi",
+      "az": "needs-owner-input",
+      "en": "translation-pending",
+      "sourceMedia": [
+        "c60-system-60"
+      ],
+      "sourceMatch": true
+    },
+    {
+      "id": "photocell-doors",
+      "sourceUrl": "https://ozaluminum.az/az/service/fotosel-qapilari",
+      "az": "needs-owner-input",
+      "en": "translation-pending",
+      "sourceMedia": [
+        "photocell-doors-65"
+      ],
+      "sourceMatch": true
+    },
+    {
+      "id": "fire-exit-doors",
+      "sourceUrl": "https://ozaluminum.az/az/service/yangin-kecid-qapilari",
+      "az": "needs-owner-input",
+      "en": "translation-pending",
+      "sourceMedia": [
+        "fire-exit-doors-66"
+      ],
+      "sourceMatch": true
+    },
+    {
+      "id": "ventilation-covers",
+      "sourceUrl": "https://ozaluminum.az/az/service/havalandirma-qapaqlari",
+      "az": "needs-owner-input",
+      "en": "translation-pending",
+      "sourceMedia": [
+        "ventilation-covers-70"
+      ],
+      "sourceMatch": true
+    },
+    {
+      "id": "sea-breeze-marina-village",
+      "sourceUrl": "https://ozaluminum.az/az/project/sea-breeze-marina-village",
+      "az": "draft",
+      "en": "translation-pending",
+      "sourceMedia": [
+        "sea-breeze-marina-village-71",
+        "sea-breeze-marina-village-72",
+        "sea-breeze-marina-village-73"
+      ],
+      "sourceMatch": true,
+      "scope": "needs-owner-input"
+    },
+    {
+      "id": "grand-restaurant",
+      "sourceUrl": "https://ozaluminum.az/az/project/grand-restaurant",
+      "az": "draft",
+      "en": "translation-pending",
+      "sourceMedia": [
+        "grand-restaurant-67",
+        "grand-restaurant-68",
+        "grand-restaurant-69"
+      ],
+      "sourceMatch": true,
+      "scope": "needs-owner-input"
+    },
+    {
+      "id": "sea-breeze-harbour-residence",
+      "sourceUrl": "https://ozaluminum.az/az/project/sea-breeze-harbour-residence",
+      "az": "draft",
+      "en": "translation-pending",
+      "sourceMedia": [
+        "sea-breeze-harbour-residence-61",
+        "sea-breeze-harbour-residence-62",
+        "sea-breeze-harbour-residence-63",
+        "sea-breeze-harbour-residence-64"
+      ],
+      "sourceMatch": true,
+      "scope": "needs-owner-input"
+    },
+    {
+      "id": "park-residences-2",
+      "sourceUrl": "https://ozaluminum.az/az/project/park-residences-2",
+      "az": "draft",
+      "en": "translation-pending",
+      "sourceMedia": [
+        "park-residences-2-56",
+        "park-residences-2-57",
+        "park-residences-2-58"
+      ],
+      "sourceMatch": true,
+      "scope": "needs-owner-input"
+    },
+    {
+      "id": "gym-kids",
+      "sourceUrl": "https://ozaluminum.az/az/project/gym-kids",
+      "az": "draft",
+      "en": "translation-pending",
+      "sourceMedia": [
+        "gym-kids-28"
+      ],
+      "sourceMatch": true,
+      "scope": "needs-owner-input"
+    },
+    {
+      "id": "limon-restoran",
+      "sourceUrl": "https://ozaluminum.az/az/project/limon-restoran",
+      "az": "draft",
+      "en": "translation-pending",
+      "sourceMedia": [
+        "limon-restoran-27"
+      ],
+      "sourceMatch": true,
+      "scope": "needs-owner-input"
+    },
+    {
+      "id": "palm-beach",
+      "sourceUrl": "https://ozaluminum.az/az/project/palm-beach",
+      "az": "draft",
+      "en": "translation-pending",
+      "sourceMedia": [
+        "palm-beach-22"
+      ],
+      "sourceMatch": true,
+      "scope": "needs-owner-input"
+    },
+    {
+      "id": "skyline-hotel",
+      "sourceUrl": "https://ozaluminum.az/az/project/skyline-hotel",
+      "az": "draft",
+      "en": "translation-pending",
+      "sourceMedia": [
+        "skyline-hotel-23"
+      ],
+      "sourceMatch": true,
+      "scope": "needs-owner-input"
+    },
+    {
+      "id": "dream-hotel",
+      "sourceUrl": "https://ozaluminum.az/az/project/dream-hotel",
+      "az": "draft",
+      "en": "translation-pending",
+      "sourceMedia": [
+        "dream-hotel-24"
+      ],
+      "sourceMatch": true,
+      "scope": "needs-owner-input"
+    },
+    {
+      "id": "xetai-dost-merkezi",
+      "sourceUrl": "https://ozaluminum.az/az/project/xetai-dost-merkezi",
+      "az": "draft",
+      "en": "translation-pending",
+      "sourceMedia": [
+        "xetai-dost-merkezi-26"
+      ],
+      "sourceMatch": true,
+      "scope": "needs-owner-input"
+    },
+    {
+      "id": "ziraat-bank",
+      "sourceUrl": "https://ozaluminum.az/az/project/ziraat-bank",
+      "az": "draft",
+      "en": "translation-pending",
+      "sourceMedia": [
+        "ziraat-bank-25"
+      ],
+      "sourceMatch": true,
+      "scope": "needs-owner-input"
+    }
+  ]
+}

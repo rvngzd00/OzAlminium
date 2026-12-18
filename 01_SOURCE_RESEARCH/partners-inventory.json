@@ -1,0 +1,46 @@
+{
+  "source": "https://ozaluminum.az/az",
+  "count": 10,
+  "partners": [
+    {
+      "name": "Çuhandaroğlu",
+      "logo_asset_retrieved": false
+    },
+    {
+      "name": "Albond",
+      "logo_asset_retrieved": false
+    },
+    {
+      "name": "Altis",
+      "logo_asset_retrieved": false
+    },
+    {
+      "name": "Asaş",
+      "logo_asset_retrieved": false
+    },
+    {
+      "name": "Bildex",
+      "logo_asset_retrieved": false
+    },
+    {
+      "name": "Burak alüminyum",
+      "logo_asset_retrieved": false
+    },
+    {
+      "name": "Metak",
+      "logo_asset_retrieved": false
+    },
+    {
+      "name": "Pimapen",
+      "logo_asset_retrieved": false
+    },
+    {
+      "name": "Rehau",
+      "logo_asset_retrieved": false
+    },
+    {
+      "name": "Schüco",
+      "logo_asset_retrieved": false
+    }
+  ]
+}

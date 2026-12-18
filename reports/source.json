@@ -1,0 +1,854 @@
+{
+  "https://ozaluminum.az/az": {
+    "url": "https://ozaluminum.az/az",
+    "locale": "az",
+    "type": "homepage",
+    "inspection_status": "audited",
+    "notes": "18 service links, six featured projects, partner names, reviews, review form, showroom location and figures.",
+    "http": "200 text/html; charset=UTF-8",
+    "assets": [
+      "https://ozaluminum.az/storage/20/s3.jpg",
+      "https://ozaluminum.az/storage/18/fasad2.jpg",
+      "https://ozaluminum.az/storage/2/window_door_aliminum_service.jpg",
+      "https://ozaluminum.az/storage/3/arakesme_service.webp",
+      "https://ozaluminum.az/storage/4/alkopan_service.jpg",
+      "https://ozaluminum.az/storage/19/kermoqranit.jpg",
+      "https://ozaluminum.az/storage/48/images.jpg",
+      "https://ozaluminum.az/storage/49/74044c68001921225dc091b71363d631.jpg",
+      "https://ozaluminum.az/storage/50/skylight.jpg",
+      "https://ozaluminum.az/storage/51/1658922766142344.jpg",
+      "https://ozaluminum.az/storage/52/keylanta-travertine5.webp",
+      "https://ozaluminum.az/storage/53/meheccer.jpg",
+      "https://ozaluminum.az/storage/54/qutu_profil.jpg",
+      "https://ozaluminum.az/storage/55/terra_cotta_system.jpg",
+      "https://ozaluminum.az/storage/59/gunesh_qirici.jpg",
+      "https://ozaluminum.az/storage/60/c60_system.jpg",
+      "https://ozaluminum.az/storage/65/fotosel-qapılar.jpeg",
+      "https://ozaluminum.az/storage/66/yangin_cixish_qapilar.jfif",
+      "https://ozaluminum.az/storage/70/havalandirma-qapaqlari.jpeg",
+      "https://ozaluminum.az/storage/71/marine.jpg",
+      "https://ozaluminum.az/storage/67/grand1.webp",
+      "https://ozaluminum.az/storage/61/harbour_residence.jpg",
+      "https://ozaluminum.az/storage/56/park_residences_2.jpg",
+      "https://ozaluminum.az/storage/28/gymkids.jpg",
+      "https://ozaluminum.az/storage/27/lr.jpg",
+      "https://ozaluminum.az/storage/32/interal_mod.png",
+      "https://ozaluminum.az/storage/7/albond.jpg",
+      "https://ozaluminum.az/storage/8/altis.webp",
+      "https://ozaluminum.az/storage/9/asas.svg",
+      "https://ozaluminum.az/storage/10/bildex.jpg",
+      "https://ozaluminum.az/storage/11/burak.png",
+      "https://ozaluminum.az/storage/12/metak.svg",
+      "https://ozaluminum.az/storage/29/pimapen-logo-png-transparent.png",
+      "https://ozaluminum.az/storage/14/rehau.jpg",
+      "https://ozaluminum.az/storage/31/schuco.png",
+      "https://ozaluminum.az/storage/33/WhatsApp-Image-2026-09-24-at-12.45.39-(1).jpeg",
+      "https://ozaluminum.az/storage/34/WhatsApp-Image-2026-09-24-at-12.45.39.jpeg",
+      "https://ozaluminum.az/storage/35/WhatsApp-Image-2026-09-24-at-12.45.40-(1).jpeg",
+      "https://ozaluminum.az/storage/36/WhatsApp-Image-2026-09-24-at-12.45.40-(2).jpeg",
+      "https://ozaluminum.az/storage/37/WhatsApp-Image-2026-09-24-at-12.45.40.jpeg",
+      "https://ozaluminum.az/storage/38/WhatsApp-Image-2026-09-24-at-12.45.41-(1).jpeg",
+      "https://ozaluminum.az/storage/39/WhatsApp-Image-2026-09-24-at-12.45.41-(2).jpeg",
+      "https://ozaluminum.az/storage/40/WhatsApp-Image-2026-09-24-at-12.45.41-(3).jpeg",
+      "https://ozaluminum.az/storage/41/WhatsApp-Image-2026-09-24-at-12.45.41-(4).jpeg",
+      "https://ozaluminum.az/storage/42/WhatsApp-Image-2026-09-24-at-12.45.41-(5).jpeg",
+      "https://ozaluminum.az/storage/43/WhatsApp-Image-2026-09-24-at-12.45.41.jpeg",
+      "https://ozaluminum.az/storage/44/WhatsApp-Image-2026-09-24-at-12.45.42-(1).jpeg",
+      "https://ozaluminum.az/storage/45/WhatsApp-Image-2026-09-24-at-12.45.42-(2).jpeg",
+      "https://ozaluminum.az/storage/46/WhatsApp-Image-2026-09-24-at-12.45.42.jpeg",
+      "https://ozaluminum.az/storage/47/Picture-001.jpg"
+    ]
+  },
+  "https://ozaluminum.az/az/contact": {
+    "url": "https://ozaluminum.az/az/contact",
+    "locale": "az",
+    "type": "contact",
+    "inspection_status": "audited",
+    "notes": "Contact data and form observed; backend unverified.",
+    "http": "200 text/html; charset=UTF-8",
+    "assets": []
+  },
+  "https://ozaluminum.az/az/service/facade-works": {
+    "url": "https://ozaluminum.az/az/service/facade-works",
+    "locale": "az",
+    "type": "service detail",
+    "inspection_status": "audited",
+    "notes": "content-present",
+    "http": "200 text/html; charset=UTF-8",
+    "assets": [
+      "https://ozaluminum.az/storage/18/fasad2.jpg",
+      "https://ozaluminum.az/storage/18/fasad2.jpg);",
+      "https://ozaluminum.az/storage/22/pb2.jpg",
+      "https://ozaluminum.az/storage/23/skyline.jpg",
+      "https://ozaluminum.az/storage/24/dreamhotel.jpg",
+      "https://ozaluminum.az/storage/26/dm.webp",
+      "https://ozaluminum.az/storage/27/lr.jpg",
+      "https://ozaluminum.az/storage/28/gymkids.jpg",
+      "https://ozaluminum.az/storage/56/park_residences_2.jpg"
+    ]
+  },
+  "https://ozaluminum.az/az/service/aluminum-windows-and-doors": {
+    "url": "https://ozaluminum.az/az/service/aluminum-windows-and-doors",
+    "locale": "az",
+    "type": "service detail",
+    "inspection_status": "audited",
+    "notes": "content-present",
+    "http": "200 text/html; charset=UTF-8",
+    "assets": [
+      "https://ozaluminum.az/storage/2/window_door_aliminum_service.jpg",
+      "https://ozaluminum.az/storage/2/window_door_aliminum_service.jpg);",
+      "https://ozaluminum.az/storage/22/pb2.jpg",
+      "https://ozaluminum.az/storage/23/skyline.jpg",
+      "https://ozaluminum.az/storage/24/dreamhotel.jpg",
+      "https://ozaluminum.az/storage/25/ziraatbank.webp",
+      "https://ozaluminum.az/storage/26/dm.webp",
+      "https://ozaluminum.az/storage/27/lr.jpg",
+      "https://ozaluminum.az/storage/28/gymkids.jpg",
+      "https://ozaluminum.az/storage/56/park_residences_2.jpg",
+      "https://ozaluminum.az/storage/61/harbour_residence.jpg",
+      "https://ozaluminum.az/storage/71/marine.jpg"
+    ]
+  },
+  "https://ozaluminum.az/az/service/partition-systems": {
+    "url": "https://ozaluminum.az/az/service/partition-systems",
+    "locale": "az",
+    "type": "service detail",
+    "inspection_status": "audited",
+    "notes": "content-present",
+    "http": "200 text/html; charset=UTF-8",
+    "assets": [
+      "https://ozaluminum.az/storage/3/arakesme_service.webp",
+      "https://ozaluminum.az/storage/3/arakesme_service.webp);",
+      "https://ozaluminum.az/storage/26/dm.webp"
+    ]
+  },
+  "https://ozaluminum.az/az/service/acp-works": {
+    "url": "https://ozaluminum.az/az/service/acp-works",
+    "locale": "az",
+    "type": "service detail",
+    "inspection_status": "audited",
+    "notes": "content-present",
+    "http": "200 text/html; charset=UTF-8",
+    "assets": [
+      "https://ozaluminum.az/storage/4/alkopan_service.jpg",
+      "https://ozaluminum.az/storage/4/alkopan_service.jpg);",
+      "https://ozaluminum.az/storage/28/gymkids.jpg",
+      "https://ozaluminum.az/storage/26/dm.webp",
+      "https://ozaluminum.az/storage/61/harbour_residence.jpg",
+      "https://ozaluminum.az/storage/67/grand1.webp"
+    ]
+  },
+  "https://ozaluminum.az/az/service/porcelain-stoneware-facades": {
+    "url": "https://ozaluminum.az/az/service/porcelain-stoneware-facades",
+    "locale": "az",
+    "type": "service detail",
+    "inspection_status": "audited",
+    "notes": "content-present",
+    "http": "200 text/html; charset=UTF-8",
+    "assets": [
+      "https://ozaluminum.az/storage/19/kermoqranit.jpg",
+      "https://ozaluminum.az/storage/19/kermoqranit.jpg);"
+    ]
+  },
+  "https://ozaluminum.az/az/service/aluminium-cebhe": {
+    "url": "https://ozaluminum.az/az/service/aluminium-cebhe",
+    "locale": "az",
+    "type": "service detail",
+    "inspection_status": "audited",
+    "notes": "content-present",
+    "http": "200 text/html; charset=UTF-8",
+    "assets": [
+      "https://ozaluminum.az/storage/48/images.jpg",
+      "https://ozaluminum.az/storage/48/images.jpg);",
+      "https://ozaluminum.az/storage/56/park_residences_2.jpg",
+      "https://ozaluminum.az/storage/61/harbour_residence.jpg",
+      "https://ozaluminum.az/storage/67/grand1.webp",
+      "https://ozaluminum.az/storage/71/marine.jpg"
+    ]
+  },
+  "https://ozaluminum.az/az/service/surgu": {
+    "url": "https://ozaluminum.az/az/service/surgu",
+    "locale": "az",
+    "type": "service detail",
+    "inspection_status": "audited",
+    "notes": "content-present",
+    "http": "200 text/html; charset=UTF-8",
+    "assets": [
+      "https://ozaluminum.az/storage/49/74044c68001921225dc091b71363d631.jpg",
+      "https://ozaluminum.az/storage/49/74044c68001921225dc091b71363d631.jpg);",
+      "https://ozaluminum.az/storage/56/park_residences_2.jpg",
+      "https://ozaluminum.az/storage/61/harbour_residence.jpg",
+      "https://ozaluminum.az/storage/67/grand1.webp"
+    ]
+  },
+  "https://ozaluminum.az/az/service/skylight": {
+    "url": "https://ozaluminum.az/az/service/skylight",
+    "locale": "az",
+    "type": "service detail",
+    "inspection_status": "audited",
+    "notes": "content-present",
+    "http": "200 text/html; charset=UTF-8",
+    "assets": [
+      "https://ozaluminum.az/storage/50/skylight.jpg",
+      "https://ozaluminum.az/storage/50/skylight.jpg);",
+      "https://ozaluminum.az/storage/67/grand1.webp"
+    ]
+  },
+  "https://ozaluminum.az/az/service/aluminium-lovhe": {
+    "url": "https://ozaluminum.az/az/service/aluminium-lovhe",
+    "locale": "az",
+    "type": "service detail",
+    "inspection_status": "audited",
+    "notes": "content-present",
+    "http": "200 text/html; charset=UTF-8",
+    "assets": [
+      "https://ozaluminum.az/storage/51/1658922766142344.jpg",
+      "https://ozaluminum.az/storage/51/1658922766142344.jpg);"
+    ]
+  },
+  "https://ozaluminum.az/az/service/travertine-uzlemeleri": {
+    "url": "https://ozaluminum.az/az/service/travertine-uzlemeleri",
+    "locale": "az",
+    "type": "service detail",
+    "inspection_status": "audited",
+    "notes": "content-present",
+    "http": "200 text/html; charset=UTF-8",
+    "assets": [
+      "https://ozaluminum.az/storage/52/keylanta-travertine5.webp",
+      "https://ozaluminum.az/storage/52/keylanta-travertine5.webp);",
+      "https://ozaluminum.az/storage/61/harbour_residence.jpg"
+    ]
+  },
+  "https://ozaluminum.az/az/service/aluminium-meheccerler": {
+    "url": "https://ozaluminum.az/az/service/aluminium-meheccerler",
+    "locale": "az",
+    "type": "service detail",
+    "inspection_status": "audited",
+    "notes": "content-present",
+    "http": "200 text/html; charset=UTF-8",
+    "assets": [
+      "https://ozaluminum.az/storage/53/meheccer.jpg",
+      "https://ozaluminum.az/storage/53/meheccer.jpg);",
+      "https://ozaluminum.az/storage/56/park_residences_2.jpg",
+      "https://ozaluminum.az/storage/61/harbour_residence.jpg",
+      "https://ozaluminum.az/storage/67/grand1.webp"
+    ]
+  },
+  "https://ozaluminum.az/az/service/dekorative-qutu-profilleri": {
+    "url": "https://ozaluminum.az/az/service/dekorative-qutu-profilleri",
+    "locale": "az",
+    "type": "service detail",
+    "inspection_status": "audited",
+    "notes": "content-present",
+    "http": "200 text/html; charset=UTF-8",
+    "assets": [
+      "https://ozaluminum.az/storage/54/qutu_profil.jpg",
+      "https://ozaluminum.az/storage/54/qutu_profil.jpg);",
+      "https://ozaluminum.az/storage/56/park_residences_2.jpg",
+      "https://ozaluminum.az/storage/61/harbour_residence.jpg"
+    ]
+  },
+  "https://ozaluminum.az/az/service/terra-cotta-isleri": {
+    "url": "https://ozaluminum.az/az/service/terra-cotta-isleri",
+    "locale": "az",
+    "type": "service detail",
+    "inspection_status": "audited",
+    "notes": "content-present",
+    "http": "200 text/html; charset=UTF-8",
+    "assets": [
+      "https://ozaluminum.az/storage/55/terra_cotta_system.jpg",
+      "https://ozaluminum.az/storage/55/terra_cotta_system.jpg);",
+      "https://ozaluminum.az/storage/56/park_residences_2.jpg"
+    ]
+  },
+  "https://ozaluminum.az/az/service/gunes-qiricilar": {
+    "url": "https://ozaluminum.az/az/service/gunes-qiricilar",
+    "locale": "az",
+    "type": "service detail",
+    "inspection_status": "audited",
+    "notes": "title-only",
+    "http": "200 text/html; charset=UTF-8",
+    "assets": [
+      "https://ozaluminum.az/storage/59/gunesh_qirici.jpg",
+      "https://ozaluminum.az/storage/59/gunesh_qirici.jpg);",
+      "https://ozaluminum.az/storage/56/park_residences_2.jpg",
+      "https://ozaluminum.az/storage/61/harbour_residence.jpg",
+      "https://ozaluminum.az/storage/67/grand1.webp"
+    ]
+  },
+  "https://ozaluminum.az/az/service/c60-sistemi": {
+    "url": "https://ozaluminum.az/az/service/c60-sistemi",
+    "locale": "az",
+    "type": "service detail",
+    "inspection_status": "audited",
+    "notes": "title-only",
+    "http": "200 text/html; charset=UTF-8",
+    "assets": [
+      "https://ozaluminum.az/storage/60/c60_system.jpg",
+      "https://ozaluminum.az/storage/60/c60_system.jpg);",
+      "https://ozaluminum.az/storage/56/park_residences_2.jpg"
+    ]
+  },
+  "https://ozaluminum.az/az/service/fotosel-qapilari": {
+    "url": "https://ozaluminum.az/az/service/fotosel-qapilari",
+    "locale": "az",
+    "type": "service detail",
+    "inspection_status": "audited",
+    "notes": "title-only",
+    "http": "200 text/html; charset=UTF-8",
+    "assets": [
+      "https://ozaluminum.az/storage/65/fotosel-qapılar.jpeg",
+      "https://ozaluminum.az/storage/65/fotosel-qapılar.jpeg);",
+      "https://ozaluminum.az/storage/61/harbour_residence.jpg"
+    ]
+  },
+  "https://ozaluminum.az/az/service/yangin-kecid-qapilari": {
+    "url": "https://ozaluminum.az/az/service/yangin-kecid-qapilari",
+    "locale": "az",
+    "type": "service detail",
+    "inspection_status": "audited",
+    "notes": "title-only",
+    "http": "200 text/html; charset=UTF-8",
+    "assets": [
+      "https://ozaluminum.az/storage/66/yangin_cixish_qapilar.jfif",
+      "https://ozaluminum.az/storage/66/yangin_cixish_qapilar.jfif);",
+      "https://ozaluminum.az/storage/61/harbour_residence.jpg"
+    ]
+  },
+  "https://ozaluminum.az/az/service/havalandirma-qapaqlari": {
+    "url": "https://ozaluminum.az/az/service/havalandirma-qapaqlari",
+    "locale": "az",
+    "type": "service detail",
+    "inspection_status": "audited",
+    "notes": "title-only",
+    "http": "200 text/html; charset=UTF-8",
+    "assets": [
+      "https://ozaluminum.az/storage/70/havalandirma-qapaqlari.jpeg",
+      "https://ozaluminum.az/storage/70/havalandirma-qapaqlari.jpeg);",
+      "https://ozaluminum.az/storage/67/grand1.webp"
+    ]
+  },
+  "https://ozaluminum.az/az/project/sea-breeze-marina-village": {
+    "url": "https://ozaluminum.az/az/project/sea-breeze-marina-village",
+    "locale": "az",
+    "type": "project detail",
+    "inspection_status": "audited",
+    "notes": "description-and-metadata",
+    "http": "200 text/html; charset=UTF-8",
+    "assets": [
+      "https://ozaluminum.az/storage/71/marine.jpg",
+      "https://ozaluminum.az/storage/72/marine2.jpg",
+      "https://ozaluminum.az/storage/73/marine3.jpg"
+    ]
+  },
+  "https://ozaluminum.az/az/project/grand-restaurant": {
+    "url": "https://ozaluminum.az/az/project/grand-restaurant",
+    "locale": "az",
+    "type": "project detail",
+    "inspection_status": "audited",
+    "notes": "Property description, second paragraph, Sea Breeze address and seven service links; company-delivered scope is not separately stated.",
+    "http": "200 text/html; charset=UTF-8",
+    "assets": [
+      "https://ozaluminum.az/storage/67/grand1.webp",
+      "https://ozaluminum.az/storage/68/grand2.webp",
+      "https://ozaluminum.az/storage/69/grand3.webp"
+    ]
+  },
+  "https://ozaluminum.az/az/project/sea-breeze-harbour-residence": {
+    "url": "https://ozaluminum.az/az/project/sea-breeze-harbour-residence",
+    "locale": "az",
+    "type": "project detail",
+    "inspection_status": "audited",
+    "notes": "description-and-metadata",
+    "http": "200 text/html; charset=UTF-8",
+    "assets": [
+      "https://ozaluminum.az/storage/61/harbour_residence.jpg",
+      "https://ozaluminum.az/storage/62/harbour_residence_2.jpg",
+      "https://ozaluminum.az/storage/63/harbour_residence_3.jpg",
+      "https://ozaluminum.az/storage/64/harbour_residence_4.jpg"
+    ]
+  },
+  "https://ozaluminum.az/az/project/park-residences-2": {
+    "url": "https://ozaluminum.az/az/project/park-residences-2",
+    "locale": "az",
+    "type": "project detail",
+    "inspection_status": "audited",
+    "notes": "description-and-metadata",
+    "http": "200 text/html; charset=UTF-8",
+    "assets": [
+      "https://ozaluminum.az/storage/56/park_residences_2.jpg",
+      "https://ozaluminum.az/storage/57/park_residences_2_2.jpg",
+      "https://ozaluminum.az/storage/58/park_residences_2_3.jpg"
+    ]
+  },
+  "https://ozaluminum.az/az/project/gym-kids": {
+    "url": "https://ozaluminum.az/az/project/gym-kids",
+    "locale": "az",
+    "type": "project detail",
+    "inspection_status": "audited",
+    "notes": "address-and-services-no-description",
+    "http": "200 text/html; charset=UTF-8",
+    "assets": [
+      "https://ozaluminum.az/storage/28/gymkids.jpg"
+    ]
+  },
+  "https://ozaluminum.az/az/project/limon-restoran": {
+    "url": "https://ozaluminum.az/az/project/limon-restoran",
+    "locale": "az",
+    "type": "project detail",
+    "inspection_status": "audited",
+    "notes": "address-and-services-no-description",
+    "http": "200 text/html; charset=UTF-8",
+    "assets": [
+      "https://ozaluminum.az/storage/27/lr.jpg"
+    ]
+  },
+  "https://ozaluminum.az/az/project/palm-beach": {
+    "url": "https://ozaluminum.az/az/project/palm-beach",
+    "locale": "az",
+    "type": "project detail",
+    "inspection_status": "audited",
+    "notes": "minimal-metadata-no-description",
+    "http": "200 text/html; charset=UTF-8",
+    "assets": [
+      "https://ozaluminum.az/storage/22/pb2.jpg"
+    ]
+  },
+  "https://ozaluminum.az/az/project/skyline-hotel": {
+    "url": "https://ozaluminum.az/az/project/skyline-hotel",
+    "locale": "az",
+    "type": "project detail",
+    "inspection_status": "audited",
+    "notes": "minimal-metadata-no-description",
+    "http": "200 text/html; charset=UTF-8",
+    "assets": [
+      "https://ozaluminum.az/storage/23/skyline.jpg"
+    ]
+  },
+  "https://ozaluminum.az/az/project/dream-hotel": {
+    "url": "https://ozaluminum.az/az/project/dream-hotel",
+    "locale": "az",
+    "type": "project detail",
+    "inspection_status": "audited",
+    "notes": "minimal-metadata-no-description",
+    "http": "200 text/html; charset=UTF-8",
+    "assets": [
+      "https://ozaluminum.az/storage/24/dreamhotel.jpg"
+    ]
+  },
+  "https://ozaluminum.az/az/project/xetai-dost-merkezi": {
+    "url": "https://ozaluminum.az/az/project/xetai-dost-merkezi",
+    "locale": "az",
+    "type": "project detail",
+    "inspection_status": "audited",
+    "notes": "address-and-services-description-placeholder",
+    "http": "200 text/html; charset=UTF-8",
+    "assets": [
+      "https://ozaluminum.az/storage/26/dm.webp"
+    ]
+  },
+  "https://ozaluminum.az/az/project/ziraat-bank": {
+    "url": "https://ozaluminum.az/az/project/ziraat-bank",
+    "locale": "az",
+    "type": "project detail",
+    "inspection_status": "audited",
+    "notes": "address-and-services-description-placeholder",
+    "http": "200 text/html; charset=UTF-8",
+    "assets": [
+      "https://ozaluminum.az/storage/25/ziraatbank.webp"
+    ]
+  },
+  "https://ozaluminum.az/en": {
+    "url": "https://ozaluminum.az/en",
+    "locale": "en",
+    "type": "homepage",
+    "inspection_status": "sampled",
+    "notes": "First five service labels in English; many other titles remain Azerbaijani.",
+    "http": "200 text/html; charset=UTF-8",
+    "assets": [
+      "https://ozaluminum.az/storage/20/s3.jpg",
+      "https://ozaluminum.az/storage/18/fasad2.jpg",
+      "https://ozaluminum.az/storage/2/window_door_aliminum_service.jpg",
+      "https://ozaluminum.az/storage/3/arakesme_service.webp",
+      "https://ozaluminum.az/storage/4/alkopan_service.jpg",
+      "https://ozaluminum.az/storage/19/kermoqranit.jpg",
+      "https://ozaluminum.az/storage/48/images.jpg",
+      "https://ozaluminum.az/storage/49/74044c68001921225dc091b71363d631.jpg",
+      "https://ozaluminum.az/storage/50/skylight.jpg",
+      "https://ozaluminum.az/storage/51/1658922766142344.jpg",
+      "https://ozaluminum.az/storage/52/keylanta-travertine5.webp",
+      "https://ozaluminum.az/storage/53/meheccer.jpg",
+      "https://ozaluminum.az/storage/54/qutu_profil.jpg",
+      "https://ozaluminum.az/storage/55/terra_cotta_system.jpg",
+      "https://ozaluminum.az/storage/59/gunesh_qirici.jpg",
+      "https://ozaluminum.az/storage/60/c60_system.jpg",
+      "https://ozaluminum.az/storage/65/fotosel-qapılar.jpeg",
+      "https://ozaluminum.az/storage/66/yangin_cixish_qapilar.jfif",
+      "https://ozaluminum.az/storage/70/havalandirma-qapaqlari.jpeg",
+      "https://ozaluminum.az/storage/71/marine.jpg",
+      "https://ozaluminum.az/storage/67/grand1.webp",
+      "https://ozaluminum.az/storage/61/harbour_residence.jpg",
+      "https://ozaluminum.az/storage/56/park_residences_2.jpg",
+      "https://ozaluminum.az/storage/28/gymkids.jpg",
+      "https://ozaluminum.az/storage/27/lr.jpg",
+      "https://ozaluminum.az/storage/32/interal_mod.png",
+      "https://ozaluminum.az/storage/7/albond.jpg",
+      "https://ozaluminum.az/storage/8/altis.webp",
+      "https://ozaluminum.az/storage/9/asas.svg",
+      "https://ozaluminum.az/storage/10/bildex.jpg",
+      "https://ozaluminum.az/storage/11/burak.png",
+      "https://ozaluminum.az/storage/12/metak.svg",
+      "https://ozaluminum.az/storage/29/pimapen-logo-png-transparent.png",
+      "https://ozaluminum.az/storage/14/rehau.jpg",
+      "https://ozaluminum.az/storage/31/schuco.png",
+      "https://ozaluminum.az/storage/33/WhatsApp-Image-2026-09-24-at-12.45.39-(1).jpeg",
+      "https://ozaluminum.az/storage/34/WhatsApp-Image-2026-09-24-at-12.45.39.jpeg",
+      "https://ozaluminum.az/storage/35/WhatsApp-Image-2026-09-24-at-12.45.40-(1).jpeg",
+      "https://ozaluminum.az/storage/36/WhatsApp-Image-2026-09-24-at-12.45.40-(2).jpeg",
+      "https://ozaluminum.az/storage/37/WhatsApp-Image-2026-09-24-at-12.45.40.jpeg",
+      "https://ozaluminum.az/storage/38/WhatsApp-Image-2026-09-24-at-12.45.41-(1).jpeg",
+      "https://ozaluminum.az/storage/39/WhatsApp-Image-2026-09-24-at-12.45.41-(2).jpeg",
+      "https://ozaluminum.az/storage/40/WhatsApp-Image-2026-09-24-at-12.45.41-(3).jpeg",
+      "https://ozaluminum.az/storage/41/WhatsApp-Image-2026-09-24-at-12.45.41-(4).jpeg",
+      "https://ozaluminum.az/storage/42/WhatsApp-Image-2026-09-24-at-12.45.41-(5).jpeg",
+      "https://ozaluminum.az/storage/43/WhatsApp-Image-2026-09-24-at-12.45.41.jpeg",
+      "https://ozaluminum.az/storage/44/WhatsApp-Image-2026-09-24-at-12.45.42-(1).jpeg",
+      "https://ozaluminum.az/storage/45/WhatsApp-Image-2026-09-24-at-12.45.42-(2).jpeg",
+      "https://ozaluminum.az/storage/46/WhatsApp-Image-2026-09-24-at-12.45.42.jpeg",
+      "https://ozaluminum.az/storage/47/Picture-001.jpg"
+    ]
+  },
+  "https://ozaluminum.az/en/service/facade-works": {
+    "url": "https://ozaluminum.az/en/service/facade-works",
+    "locale": "en",
+    "type": "service detail",
+    "inspection_status": "sampled",
+    "notes": "English title, Azerbaijani body/features.",
+    "http": "200 text/html; charset=UTF-8",
+    "assets": [
+      "https://ozaluminum.az/storage/18/fasad2.jpg",
+      "https://ozaluminum.az/storage/18/fasad2.jpg);",
+      "https://ozaluminum.az/storage/22/pb2.jpg",
+      "https://ozaluminum.az/storage/23/skyline.jpg",
+      "https://ozaluminum.az/storage/24/dreamhotel.jpg",
+      "https://ozaluminum.az/storage/26/dm.webp",
+      "https://ozaluminum.az/storage/27/lr.jpg",
+      "https://ozaluminum.az/storage/28/gymkids.jpg",
+      "https://ozaluminum.az/storage/56/park_residences_2.jpg"
+    ]
+  },
+  "https://ozaluminum.az/en/project/sea-breeze-marina-village": {
+    "url": "https://ozaluminum.az/en/project/sea-breeze-marina-village",
+    "locale": "en",
+    "type": "project detail",
+    "inspection_status": "sampled",
+    "notes": "Azerbaijani body text and mixed service labels.",
+    "http": "200 text/html; charset=UTF-8",
+    "assets": [
+      "https://ozaluminum.az/storage/71/marine.jpg",
+      "https://ozaluminum.az/storage/72/marine2.jpg",
+      "https://ozaluminum.az/storage/73/marine3.jpg"
+    ]
+  },
+  "https://ozaluminum.az/ru": {
+    "url": "https://ozaluminum.az/ru",
+    "locale": "ru",
+    "type": "locale",
+    "inspection_status": "not-retrieved",
+    "notes": "Tool error; does not establish 404.",
+    "http": "200 text/html; charset=UTF-8",
+    "assets": [
+      "https://ozaluminum.az/storage/20/s3.jpg",
+      "https://ozaluminum.az/storage/18/fasad2.jpg",
+      "https://ozaluminum.az/storage/2/window_door_aliminum_service.jpg",
+      "https://ozaluminum.az/storage/3/arakesme_service.webp",
+      "https://ozaluminum.az/storage/4/alkopan_service.jpg",
+      "https://ozaluminum.az/storage/19/kermoqranit.jpg",
+      "https://ozaluminum.az/storage/48/images.jpg",
+      "https://ozaluminum.az/storage/49/74044c68001921225dc091b71363d631.jpg",
+      "https://ozaluminum.az/storage/50/skylight.jpg",
+      "https://ozaluminum.az/storage/51/1658922766142344.jpg",
+      "https://ozaluminum.az/storage/52/keylanta-travertine5.webp",
+      "https://ozaluminum.az/storage/53/meheccer.jpg",
+      "https://ozaluminum.az/storage/54/qutu_profil.jpg",
+      "https://ozaluminum.az/storage/55/terra_cotta_system.jpg",
+      "https://ozaluminum.az/storage/59/gunesh_qirici.jpg",
+      "https://ozaluminum.az/storage/60/c60_system.jpg",
+      "https://ozaluminum.az/storage/65/fotosel-qapılar.jpeg",
+      "https://ozaluminum.az/storage/66/yangin_cixish_qapilar.jfif",
+      "https://ozaluminum.az/storage/70/havalandirma-qapaqlari.jpeg",
+      "https://ozaluminum.az/storage/71/marine.jpg",
+      "https://ozaluminum.az/storage/67/grand1.webp",
+      "https://ozaluminum.az/storage/61/harbour_residence.jpg",
+      "https://ozaluminum.az/storage/56/park_residences_2.jpg",
+      "https://ozaluminum.az/storage/28/gymkids.jpg",
+      "https://ozaluminum.az/storage/27/lr.jpg",
+      "https://ozaluminum.az/storage/32/interal_mod.png",
+      "https://ozaluminum.az/storage/7/albond.jpg",
+      "https://ozaluminum.az/storage/8/altis.webp",
+      "https://ozaluminum.az/storage/9/asas.svg",
+      "https://ozaluminum.az/storage/10/bildex.jpg",
+      "https://ozaluminum.az/storage/11/burak.png",
+      "https://ozaluminum.az/storage/12/metak.svg",
+      "https://ozaluminum.az/storage/29/pimapen-logo-png-transparent.png",
+      "https://ozaluminum.az/storage/14/rehau.jpg",
+      "https://ozaluminum.az/storage/31/schuco.png",
+      "https://ozaluminum.az/storage/33/WhatsApp-Image-2026-09-24-at-12.45.39-(1).jpeg",
+      "https://ozaluminum.az/storage/34/WhatsApp-Image-2026-09-24-at-12.45.39.jpeg",
+      "https://ozaluminum.az/storage/35/WhatsApp-Image-2026-09-24-at-12.45.40-(1).jpeg",
+      "https://ozaluminum.az/storage/36/WhatsApp-Image-2026-09-24-at-12.45.40-(2).jpeg",
+      "https://ozaluminum.az/storage/37/WhatsApp-Image-2026-09-24-at-12.45.40.jpeg",
+      "https://ozaluminum.az/storage/38/WhatsApp-Image-2026-09-24-at-12.45.41-(1).jpeg",
+      "https://ozaluminum.az/storage/39/WhatsApp-Image-2026-09-24-at-12.45.41-(2).jpeg",
+      "https://ozaluminum.az/storage/40/WhatsApp-Image-2026-09-24-at-12.45.41-(3).jpeg",
+      "https://ozaluminum.az/storage/41/WhatsApp-Image-2026-09-24-at-12.45.41-(4).jpeg",
+      "https://ozaluminum.az/storage/42/WhatsApp-Image-2026-09-24-at-12.45.41-(5).jpeg",
+      "https://ozaluminum.az/storage/43/WhatsApp-Image-2026-09-24-at-12.45.41.jpeg",
+      "https://ozaluminum.az/storage/44/WhatsApp-Image-2026-09-24-at-12.45.42-(1).jpeg",
+      "https://ozaluminum.az/storage/45/WhatsApp-Image-2026-09-24-at-12.45.42-(2).jpeg",
+      "https://ozaluminum.az/storage/46/WhatsApp-Image-2026-09-24-at-12.45.42.jpeg",
+      "https://ozaluminum.az/storage/47/Picture-001.jpg"
+    ]
+  },
+  "https://ozaluminum.az/sitemap.xml": {
+    "url": "https://ozaluminum.az/sitemap.xml",
+    "locale": "n/a",
+    "type": "sitemap",
+    "inspection_status": "not-retrieved",
+    "notes": "Check origin manually.",
+    "http": "200 application/xml",
+    "assets": []
+  },
+  "https://ozaluminum.az/robots.txt": {
+    "url": "https://ozaluminum.az/robots.txt",
+    "locale": "n/a",
+    "type": "robots",
+    "inspection_status": "not-retrieved",
+    "notes": "Check origin manually.",
+    "http": "200 text/plain",
+    "assets": []
+  },
+  "https://ozaluminum.az/en/service/aluminum-windows-and-doors": {
+    "http": "200 text/html; charset=UTF-8",
+    "assets": [
+      "https://ozaluminum.az/storage/2/window_door_aliminum_service.jpg",
+      "https://ozaluminum.az/storage/2/window_door_aliminum_service.jpg);",
+      "https://ozaluminum.az/storage/22/pb2.jpg",
+      "https://ozaluminum.az/storage/23/skyline.jpg",
+      "https://ozaluminum.az/storage/24/dreamhotel.jpg",
+      "https://ozaluminum.az/storage/25/ziraatbank.webp",
+      "https://ozaluminum.az/storage/26/dm.webp",
+      "https://ozaluminum.az/storage/27/lr.jpg",
+      "https://ozaluminum.az/storage/28/gymkids.jpg",
+      "https://ozaluminum.az/storage/56/park_residences_2.jpg",
+      "https://ozaluminum.az/storage/61/harbour_residence.jpg",
+      "https://ozaluminum.az/storage/71/marine.jpg"
+    ]
+  },
+  "https://ozaluminum.az/en/service/partition-systems": {
+    "http": "200 text/html; charset=UTF-8",
+    "assets": [
+      "https://ozaluminum.az/storage/3/arakesme_service.webp",
+      "https://ozaluminum.az/storage/3/arakesme_service.webp);",
+      "https://ozaluminum.az/storage/26/dm.webp"
+    ]
+  },
+  "https://ozaluminum.az/en/service/acp-works": {
+    "http": "200 text/html; charset=UTF-8",
+    "assets": [
+      "https://ozaluminum.az/storage/4/alkopan_service.jpg",
+      "https://ozaluminum.az/storage/4/alkopan_service.jpg);",
+      "https://ozaluminum.az/storage/28/gymkids.jpg",
+      "https://ozaluminum.az/storage/26/dm.webp",
+      "https://ozaluminum.az/storage/61/harbour_residence.jpg",
+      "https://ozaluminum.az/storage/67/grand1.webp"
+    ]
+  },
+  "https://ozaluminum.az/en/service/porcelain-stoneware-facades": {
+    "http": "200 text/html; charset=UTF-8",
+    "assets": [
+      "https://ozaluminum.az/storage/19/kermoqranit.jpg",
+      "https://ozaluminum.az/storage/19/kermoqranit.jpg);"
+    ]
+  },
+  "https://ozaluminum.az/en/service/aluminium-cebhe": {
+    "http": "200 text/html; charset=UTF-8",
+    "assets": [
+      "https://ozaluminum.az/storage/48/images.jpg",
+      "https://ozaluminum.az/storage/48/images.jpg);",
+      "https://ozaluminum.az/storage/56/park_residences_2.jpg",
+      "https://ozaluminum.az/storage/61/harbour_residence.jpg",
+      "https://ozaluminum.az/storage/67/grand1.webp",
+      "https://ozaluminum.az/storage/71/marine.jpg"
+    ]
+  },
+  "https://ozaluminum.az/en/service/surgu": {
+    "http": "200 text/html; charset=UTF-8",
+    "assets": [
+      "https://ozaluminum.az/storage/49/74044c68001921225dc091b71363d631.jpg",
+      "https://ozaluminum.az/storage/49/74044c68001921225dc091b71363d631.jpg);",
+      "https://ozaluminum.az/storage/56/park_residences_2.jpg",
+      "https://ozaluminum.az/storage/61/harbour_residence.jpg",
+      "https://ozaluminum.az/storage/67/grand1.webp"
+    ]
+  },
+  "https://ozaluminum.az/en/service/skylight": {
+    "http": "200 text/html; charset=UTF-8",
+    "assets": [
+      "https://ozaluminum.az/storage/50/skylight.jpg",
+      "https://ozaluminum.az/storage/50/skylight.jpg);",
+      "https://ozaluminum.az/storage/67/grand1.webp"
+    ]
+  },
+  "https://ozaluminum.az/en/service/aluminium-lovhe": {
+    "http": "200 text/html; charset=UTF-8",
+    "assets": [
+      "https://ozaluminum.az/storage/51/1658922766142344.jpg",
+      "https://ozaluminum.az/storage/51/1658922766142344.jpg);"
+    ]
+  },
+  "https://ozaluminum.az/en/service/travertine-uzlemeleri": {
+    "http": "200 text/html; charset=UTF-8",
+    "assets": [
+      "https://ozaluminum.az/storage/52/keylanta-travertine5.webp",
+      "https://ozaluminum.az/storage/52/keylanta-travertine5.webp);",
+      "https://ozaluminum.az/storage/61/harbour_residence.jpg"
+    ]
+  },
+  "https://ozaluminum.az/en/service/aluminium-meheccerler": {
+    "http": "200 text/html; charset=UTF-8",
+    "assets": [
+      "https://ozaluminum.az/storage/53/meheccer.jpg",
+      "https://ozaluminum.az/storage/53/meheccer.jpg);",
+      "https://ozaluminum.az/storage/56/park_residences_2.jpg",
+      "https://ozaluminum.az/storage/61/harbour_residence.jpg",
+      "https://ozaluminum.az/storage/67/grand1.webp"
+    ]
+  },
+  "https://ozaluminum.az/en/service/dekorative-qutu-profilleri": {
+    "http": "200 text/html; charset=UTF-8",
+    "assets": [
+      "https://ozaluminum.az/storage/54/qutu_profil.jpg",
+      "https://ozaluminum.az/storage/54/qutu_profil.jpg);",
+      "https://ozaluminum.az/storage/56/park_residences_2.jpg",
+      "https://ozaluminum.az/storage/61/harbour_residence.jpg"
+    ]
+  },
+  "https://ozaluminum.az/en/service/terra-cotta-isleri": {
+    "http": "200 text/html; charset=UTF-8",
+    "assets": [
+      "https://ozaluminum.az/storage/55/terra_cotta_system.jpg",
+      "https://ozaluminum.az/storage/55/terra_cotta_system.jpg);",
+      "https://ozaluminum.az/storage/56/park_residences_2.jpg"
+    ]
+  },
+  "https://ozaluminum.az/en/service/gunes-qiricilar": {
+    "http": "200 text/html; charset=UTF-8",
+    "assets": [
+      "https://ozaluminum.az/storage/59/gunesh_qirici.jpg",
+      "https://ozaluminum.az/storage/59/gunesh_qirici.jpg);",
+      "https://ozaluminum.az/storage/56/park_residences_2.jpg",
+      "https://ozaluminum.az/storage/61/harbour_residence.jpg",
+      "https://ozaluminum.az/storage/67/grand1.webp"
+    ]
+  },
+  "https://ozaluminum.az/en/service/c60-sistemi": {
+    "http": "200 text/html; charset=UTF-8",
+    "assets": [
+      "https://ozaluminum.az/storage/60/c60_system.jpg",
+      "https://ozaluminum.az/storage/60/c60_system.jpg);",
+      "https://ozaluminum.az/storage/56/park_residences_2.jpg"
+    ]
+  },
+  "https://ozaluminum.az/en/service/fotosel-qapilari": {
+    "http": "200 text/html; charset=UTF-8",
+    "assets": [
+      "https://ozaluminum.az/storage/65/fotosel-qapılar.jpeg",
+      "https://ozaluminum.az/storage/65/fotosel-qapılar.jpeg);",
+      "https://ozaluminum.az/storage/61/harbour_residence.jpg"
+    ]
+  },
+  "https://ozaluminum.az/en/service/yangin-kecid-qapilari": {
+    "http": "200 text/html; charset=UTF-8",
+    "assets": [
+      "https://ozaluminum.az/storage/66/yangin_cixish_qapilar.jfif",
+      "https://ozaluminum.az/storage/66/yangin_cixish_qapilar.jfif);",
+      "https://ozaluminum.az/storage/61/harbour_residence.jpg"
+    ]
+  },
+  "https://ozaluminum.az/en/service/havalandirma-qapaqlari": {
+    "http": "200 text/html; charset=UTF-8",
+    "assets": [
+      "https://ozaluminum.az/storage/70/havalandirma-qapaqlari.jpeg",
+      "https://ozaluminum.az/storage/70/havalandirma-qapaqlari.jpeg);",
+      "https://ozaluminum.az/storage/67/grand1.webp"
+    ]
+  },
+  "https://ozaluminum.az/en/project/grand-restaurant": {
+    "http": "200 text/html; charset=UTF-8",
+    "assets": [
+      "https://ozaluminum.az/storage/67/grand1.webp",
+      "https://ozaluminum.az/storage/68/grand2.webp",
+      "https://ozaluminum.az/storage/69/grand3.webp"
+    ]
+  },
+  "https://ozaluminum.az/en/project/sea-breeze-harbour-residence": {
+    "http": "200 text/html; charset=UTF-8",
+    "assets": [
+      "https://ozaluminum.az/storage/61/harbour_residence.jpg",
+      "https://ozaluminum.az/storage/62/harbour_residence_2.jpg",
+      "https://ozaluminum.az/storage/63/harbour_residence_3.jpg",
+      "https://ozaluminum.az/storage/64/harbour_residence_4.jpg"
+    ]
+  },
+  "https://ozaluminum.az/en/project/park-residences-2": {
+    "http": "200 text/html; charset=UTF-8",
+    "assets": [
+      "https://ozaluminum.az/storage/56/park_residences_2.jpg",
+      "https://ozaluminum.az/storage/57/park_residences_2_2.jpg",
+      "https://ozaluminum.az/storage/58/park_residences_2_3.jpg"
+    ]
+  },
+  "https://ozaluminum.az/en/project/gym-kids": {
+    "http": "200 text/html; charset=UTF-8",
+    "assets": [
+      "https://ozaluminum.az/storage/28/gymkids.jpg"
+    ]
+  },
+  "https://ozaluminum.az/en/project/limon-restoran": {
+    "http": "200 text/html; charset=UTF-8",
+    "assets": [
+      "https://ozaluminum.az/storage/27/lr.jpg"
+    ]
+  },
+  "https://ozaluminum.az/en/project/palm-beach": {
+    "http": "200 text/html; charset=UTF-8",
+    "assets": [
+      "https://ozaluminum.az/storage/22/pb2.jpg"
+    ]
+  },
+  "https://ozaluminum.az/en/project/skyline-hotel": {
+    "http": "200 text/html; charset=UTF-8",
+    "assets": [
+      "https://ozaluminum.az/storage/23/skyline.jpg"
+    ]
+  },
+  "https://ozaluminum.az/en/project/dream-hotel": {
+    "http": "200 text/html; charset=UTF-8",
+    "assets": [
+      "https://ozaluminum.az/storage/24/dreamhotel.jpg"
+    ]
+  },
+  "https://ozaluminum.az/en/project/xetai-dost-merkezi": {
+    "http": "200 text/html; charset=UTF-8",
+    "assets": [
+      "https://ozaluminum.az/storage/26/dm.webp"
+    ]
+  },
+  "https://ozaluminum.az/en/project/ziraat-bank": {
+    "http": "200 text/html; charset=UTF-8",
+    "assets": [
+      "https://ozaluminum.az/storage/25/ziraatbank.webp"
+    ]
+  }
+}

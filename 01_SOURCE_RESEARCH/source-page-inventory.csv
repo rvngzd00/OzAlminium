@@ -1,0 +1,38 @@
+﻿url,locale,type,inspection_status,notes
+https://ozaluminum.az/az,az,homepage,audited,"18 service links, six featured projects, partner names, reviews, review form, showroom location and figures."
+https://ozaluminum.az/az/contact,az,contact,audited,Contact data and form observed; backend unverified.
+https://ozaluminum.az/az/service/facade-works,az,service detail,audited,content-present
+https://ozaluminum.az/az/service/aluminum-windows-and-doors,az,service detail,audited,content-present
+https://ozaluminum.az/az/service/partition-systems,az,service detail,audited,content-present
+https://ozaluminum.az/az/service/acp-works,az,service detail,audited,content-present
+https://ozaluminum.az/az/service/porcelain-stoneware-facades,az,service detail,audited,content-present
+https://ozaluminum.az/az/service/aluminium-cebhe,az,service detail,audited,content-present
+https://ozaluminum.az/az/service/surgu,az,service detail,audited,content-present
+https://ozaluminum.az/az/service/skylight,az,service detail,audited,content-present
+https://ozaluminum.az/az/service/aluminium-lovhe,az,service detail,audited,content-present
+https://ozaluminum.az/az/service/travertine-uzlemeleri,az,service detail,audited,content-present
+https://ozaluminum.az/az/service/aluminium-meheccerler,az,service detail,audited,content-present
+https://ozaluminum.az/az/service/dekorative-qutu-profilleri,az,service detail,audited,content-present
+https://ozaluminum.az/az/service/terra-cotta-isleri,az,service detail,audited,content-present
+https://ozaluminum.az/az/service/gunes-qiricilar,az,service detail,audited,title-only
+https://ozaluminum.az/az/service/c60-sistemi,az,service detail,audited,title-only
+https://ozaluminum.az/az/service/fotosel-qapilari,az,service detail,audited,title-only
+https://ozaluminum.az/az/service/yangin-kecid-qapilari,az,service detail,audited,title-only
+https://ozaluminum.az/az/service/havalandirma-qapaqlari,az,service detail,audited,title-only
+https://ozaluminum.az/az/project/sea-breeze-marina-village,az,project detail,audited,description-and-metadata
+https://ozaluminum.az/az/project/grand-restaurant,az,project detail,audited,"Property description, second paragraph, Sea Breeze address and seven service links; company-delivered scope is not separately stated."
+https://ozaluminum.az/az/project/sea-breeze-harbour-residence,az,project detail,audited,description-and-metadata
+https://ozaluminum.az/az/project/park-residences-2,az,project detail,audited,description-and-metadata
+https://ozaluminum.az/az/project/gym-kids,az,project detail,audited,address-and-services-no-description
+https://ozaluminum.az/az/project/limon-restoran,az,project detail,audited,address-and-services-no-description
+https://ozaluminum.az/az/project/palm-beach,az,project detail,audited,minimal-metadata-no-description
+https://ozaluminum.az/az/project/skyline-hotel,az,project detail,audited,minimal-metadata-no-description
+https://ozaluminum.az/az/project/dream-hotel,az,project detail,audited,minimal-metadata-no-description
+https://ozaluminum.az/az/project/xetai-dost-merkezi,az,project detail,audited,address-and-services-description-placeholder
+https://ozaluminum.az/az/project/ziraat-bank,az,project detail,audited,address-and-services-description-placeholder
+https://ozaluminum.az/en,en,homepage,sampled,First five service labels in English; many other titles remain Azerbaijani.
+https://ozaluminum.az/en/service/facade-works,en,service detail,sampled,"English title, Azerbaijani body/features."
+https://ozaluminum.az/en/project/sea-breeze-marina-village,en,project detail,sampled,Azerbaijani body text and mixed service labels.
+https://ozaluminum.az/ru,ru,locale,not-retrieved,Tool error; does not establish 404.
+https://ozaluminum.az/sitemap.xml,n/a,sitemap,not-retrieved,Check origin manually.
+https://ozaluminum.az/robots.txt,n/a,robots,not-retrieved,Check origin manually.

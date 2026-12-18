@@ -1,0 +1,560 @@
+{
+  "company_name": "ÖZALUMINUM",
+  "primary_source": "https://ozaluminum.az/az",
+  "services": [
+    {
+      "id": "facade-works",
+      "slug": "facade-works",
+      "title_az": "Fasad işləri",
+      "title_en": "Facade works",
+      "status": "content-present",
+      "description_az": "Özaluminum, müasir memarlığın tələblərinə cavab verən fasad sistemləri ilə binalarınıza estetik, dayanıqlı və funksional görünüş qazandırır. Fasad yalnız binanın xarici görünüşü deyil, eyni zamanda onun enerji səmərəliliyi və izolyasiya səviyyəsini də müəyyən edən əsas elementlərdən biridir.",
+      "features_az": [
+        "Estetik dizayn: Minimalist və modern xətlərdən tutmuş klassik və dekorativ üslublara qədər geniş seçim",
+        "Yüksək izolyasiya: İsti-soyuq, rütubət və səsə qarşı effektiv qoruma",
+        "Dayanıqlı materiallar: Alüminium, kompozit panel, kermoqranit və digər yüksək keyfiyyətli örtüklərlə işlənir",
+        "Hava şəraitinə davamlılıq: Yağış, külək və ultrabənövşəyi şüalara qarşı uzunömürlü müdafiə",
+        "Enerji qənaəti: İstilik itkisini minimuma endirən struktur quruluş",
+        "Modern və klassik tikililərlə uyğunluq: Ofislər, yaşayış binaları, biznes mərkəzləri və ictimai obyektlər üçün idealdır"
+      ],
+      "source_url": "https://ozaluminum.az/az/service/facade-works"
+    },
+    {
+      "id": "aluminum-windows-and-doors",
+      "slug": "aluminum-windows-and-doors",
+      "title_az": "Alüminium pəncərə və qapılar",
+      "title_en": "Aluminum windows and doors",
+      "status": "content-present",
+      "description_az": "Özaluminum tərəfindən təqdim olunan alüminium pəncərə və qapılar, funksionallığı və estetik görünüşü birləşdirir. Müasir interyer və eksteryer dizaynlarına uyğun hazırlanır və yüksək davamlılığa malikdir.",
+      "features_az": [
+        "İsti və soyuğa qarşı izolyasiya",
+        "Müxtəlif açılma-bağlanma mexanizmləri",
+        "Rəng və ölçü seçim imkanı",
+        "Yüksək keyfiyyətli profil və şüşə",
+        "Aşağı texniki qulluq tələbi"
+      ],
+      "source_url": "https://ozaluminum.az/az/service/aluminum-windows-and-doors"
+    },
+    {
+      "id": "partition-systems",
+      "slug": "partition-systems",
+      "title_az": "Arakəsmə sistemləri",
+      "title_en": "Partition systems",
+      "status": "content-present",
+      "description_az": "Ofis və daxili məkanlar üçün nəzərdə tutulmuş arakəsmə sistemləri ilə funksional və zövqlü interyerlər yaratmaq mümkündür. Özaluminum arakəsmələri iş yerlərində səmərəli məkan bölgüsü və estetik rahatlıq təmin edir.",
+      "features_az": [
+        "Şüşəli və tam panel modellər",
+        "Ofis və kommersiya obyektlərinə uyğun",
+        "Sadə və sürətli montaj",
+        "Akustik izolyasiya seçimi",
+        "Minimalist və modern dizayn"
+      ],
+      "source_url": "https://ozaluminum.az/az/service/partition-systems"
+    },
+    {
+      "id": "acp-works",
+      "slug": "acp-works",
+      "title_az": "Alkopan işləri",
+      "title_en": "ACP Works",
+      "status": "content-present",
+      "description_az": "Alüminium kompozit panellərlə (alkopan) binalarınız müasir və dinamik görünüş qazanır. Özaluminum alkopan sistemləri fasadlara estetik, davamlı və funksional xüsusiyyətlər qazandırır.",
+      "features_az": [
+        "Yüngül və davamlı material",
+        "Geniş rəng və tekstura seçimi",
+        "Yağış, günəş və rütubətə qarşı davamlılıq",
+        "Yanğına qarşı qoruma",
+        "Müasir memarlıqla tam uyğunluq"
+      ],
+      "source_url": "https://ozaluminum.az/az/service/acp-works"
+    },
+    {
+      "id": "porcelain-stoneware-facades",
+      "slug": "porcelain-stoneware-facades",
+      "title_az": "Kermoqranit fasadlar",
+      "title_en": "Porcelain stoneware facades",
+      "status": "content-present",
+      "description_az": "Kermoqranit fasadlar binalara möhkəmlik və zəriflik bəxş edir. Özaluminum, bu sistemləri yüksək keyfiyyətli keramika üzlüklərlə həyata keçirərək həm funksional, həm də vizual üstünlüklər təqdim edir.",
+      "features_az": [
+        "Təbii daş effekti və lüks görünüş",
+        "Donmaya, günəşə və rütubətə qarşı yüksək dayanıqlılıq",
+        "Aşağı texniki xidmət ehtiyacı",
+        "Ağır iqlim şərtlərinə uyğunluq",
+        "A1 sinifli yanğına davamlılıq"
+      ],
+      "source_url": "https://ozaluminum.az/az/service/porcelain-stoneware-facades"
+    },
+    {
+      "id": "aluminium-facade",
+      "slug": "aluminium-cebhe",
+      "title_az": "ALÜMİNİUM CƏBHƏ",
+      "title_en": null,
+      "status": "content-present",
+      "description_az": "Alüminium cəbhə sistemləri müasir memarlığa estetik dəyər qatmaqla yanaşı, binaların xarici təsirlərdən maksimum səviyyədə qorunmasını təmin edir. Özaluminum olaraq bu sistemləri yüksək izolyasiya və mühəndislik standartları ilə həyata keçiririk.",
+      "features_az": [
+        "Müasir və prestijli görünüş",
+        "İstilik və səs izolyasiyasında yüksək performans",
+        "Uzunömürlü, paslanmayan və möhkəm konstruksiya",
+        "Atmosfer təsirlərinə və rütubətə qarşı davamlılıq",
+        "Fərdi memarlıq layihələrinə uyğun çevik dizayn"
+      ],
+      "source_url": "https://ozaluminum.az/az/service/aluminium-cebhe"
+    },
+    {
+      "id": "sliding-systems",
+      "slug": "surgu",
+      "title_az": "SÜRGÜ",
+      "title_en": null,
+      "status": "content-present",
+      "description_az": "Sürgü sistemləri məkanlarda genişlik və rahat keçid imkanı yaradaraq interyer ilə eksteryeri harmonik şəkildə birləşdirir. Özaluminum bu sistemləri maksimum funksionallıq və rahat istifadə rahatlığı ilə təqdim edir.",
+      "features_az": [
+        "Geniş panoramik baxış bucağı və maksimum işıqlandırma",
+        "Asan və səssiz sürüşmə mexanizmi",
+        "Yerə qənaət edən erqonomik dizayn",
+        "Yüksək hava və su sızdırmazlığı",
+        "Təhlükəsizlik və etibarlı kilidləmə sistemləri"
+      ],
+      "source_url": "https://ozaluminum.az/az/service/surgu"
+    },
+    {
+      "id": "skylight",
+      "slug": "skylight",
+      "title_az": "SKYLİGHT",
+      "title_en": null,
+      "status": "content-present",
+      "description_az": "Skylight sistemləri daxili məkanları təbii işıqla zənginləşdirərək füsunkar atmosfer yaradır. Özaluminum bu şüşədam və işıqlıq həllərini təhlükəsizlik və enerjiyə qənaət prinsipləri ilə quraşdırır.",
+      "features_az": [
+        "Təbii işıqdan maksimum istifadə imkanı",
+        "Enerji xərclərinin azalmasına dəstək",
+        "Yüksək möhkəmliyə malik təhlükəsiz şüşələnmə",
+        "Su sızdırmazlığı və effektiv drenaj sistemi",
+        "Estetik və modern dam dizaynı"
+      ],
+      "source_url": "https://ozaluminum.az/az/service/skylight"
+    },
+    {
+      "id": "aluminium-sheets",
+      "slug": "aluminium-lovhe",
+      "title_az": "ALUMİNİUM LÖVHƏ",
+      "title_en": null,
+      "status": "content-present",
+      "description_az": "Alüminium lövhələr fasad bəzəklərində və üzləmələrində yüngüllüyü və elastikliyi ilə seçilir. Özaluminum bu materialları ən son texnologiyalarla forma verərək fərqli layihələrə tətbiq edir.",
+      "features_az": [
+        "Yüngül çəki sayəsində asan montaj və konstruksiyaya az yük",
+        "Geniş rəng və tekstura seçimi imkanı",
+        "Deformasiyaya və korroziyaya qarşı davamlılıq",
+        "Asan təmizlənən və aşağı texniki xidmət tələb edən səth",
+        "Müxtəlif formalara gətirilə bilən yüksək elastiklik"
+      ],
+      "source_url": "https://ozaluminum.az/az/service/aluminium-lovhe"
+    },
+    {
+      "id": "travertine-cladding",
+      "slug": "travertine-uzlemeleri",
+      "title_az": "TRAVERTİNE ÜZLƏMƏLƏRİ",
+      "title_en": null,
+      "status": "content-present",
+      "description_az": "Travertin üzləmələri binalara təbii gözəllik, klassik zəriflik və əzəmətli görünüş qazandırır. Özaluminum bu təbii daşları yüksək dəqiqliklə emal edərək uzunömürlü fasad həlləri təqdim edir.",
+      "features_az": [
+        "Unikal təbii naxışlar və zərif rəng tonları",
+        "İstilik dəyişikliklərinə və aşınmaya qarşı dözümlülük",
+        "Uzun illər boyu dəyişməyən estetik görünüş",
+        "Fasadlara xüsusi monumental hava qatması",
+        "Ekoloji təmiz və təbii material"
+      ],
+      "source_url": "https://ozaluminum.az/az/service/travertine-uzlemeleri"
+    },
+    {
+      "id": "aluminium-railings",
+      "slug": "aluminium-meheccerler",
+      "title_az": "ALÜMİNİUM MƏHƏCCƏRLƏR",
+      "title_en": null,
+      "status": "content-present",
+      "description_az": "Alüminium məhəccərlər balkon, terras və pilləkənlərdə təhlükəsizliyi təmin etməklə yanaşı, memarlığa zəriflik əlavə edir. Özaluminum bu sistemləri davamlılıq və estetik tarazlığı qorumaqla quraşdırır.",
+      "features_az": [
+        "Paslanmayan və uzunömürlü quruluş",
+        "Minimalist və müasir dizayn xətləri",
+        "Yüngül, lakin olduqca möhkəm mexaniki dayanıqlıq",
+        "Xüsusi qulluq və boyama tələb etməyən səth",
+        "Müxtəlif memarlıq üslublarına tam uyğunlaşma"
+      ],
+      "source_url": "https://ozaluminum.az/az/service/aluminium-meheccerler"
+    },
+    {
+      "id": "decorative-box-profiles",
+      "slug": "dekorative-qutu-profilleri",
+      "title_az": "DEKORATİVE QUTU PROFİLLƏRİ",
+      "title_en": null,
+      "status": "content-present",
+      "description_az": "Dekorativ qutu profilləri fasad və interyer dizaynlarında fərqli vizual həndəsə yaratmaq üçün istifadə olunur. Özaluminum bu profillərlə layihələrə funksional və müasir toxunuşlar edir.",
+      "features_az": [
+        "Unikal və dinamik fasad xətləri yaratmaq imkanı",
+        "Fərqli rəng (RAL kataloqu) və ölçü seçimləri",
+        "Xarici mühit amillərinə qarşı yüksək dözümlülük",
+        "Yüngül çəki və rahat montaj üstünlüyü",
+        "Memarlıqda kreativ ideyaların reallaşdırılması"
+      ],
+      "source_url": "https://ozaluminum.az/az/service/dekorative-qutu-profilleri"
+    },
+    {
+      "id": "terra-cotta-works",
+      "slug": "terra-cotta-isleri",
+      "title_az": "TERRA COTTA İŞLƏRİ",
+      "title_en": null,
+      "status": "content-present",
+      "description_az": "Terra cotta sistemləri təbii gildən hazırlanaraq binalara klassik və modern üslubun vəhdətini gətirir. Özaluminum bu ekoloji fasad həllərini yüksək performans standartları ilə tətbiq edir.",
+      "features_az": [
+        "Ekoloji təmiz və təbii gil tərkibi",
+        "İstilik və səs izolyasiyasında əla göstəricilər",
+        "Günəş şüalarına və solmaya qarşı davamlılıq",
+        "Binalara unikal və prestijli fasad toxuması qazandırması",
+        "Uzunömürlü və etibarlı asma sistem həlləri"
+      ],
+      "source_url": "https://ozaluminum.az/az/service/terra-cotta-isleri"
+    },
+    {
+      "id": "sun-breakers",
+      "slug": "gunes-qiricilar",
+      "title_az": "Günəş qırıcılar",
+      "title_en": null,
+      "status": "title-only",
+      "description_az": null,
+      "features_az": [],
+      "source_url": "https://ozaluminum.az/az/service/gunes-qiricilar"
+    },
+    {
+      "id": "c60-system",
+      "slug": "c60-sistemi",
+      "title_az": "c60 sistemi",
+      "title_en": null,
+      "status": "title-only",
+      "description_az": null,
+      "features_az": [],
+      "source_url": "https://ozaluminum.az/az/service/c60-sistemi"
+    },
+    {
+      "id": "photocell-doors",
+      "slug": "fotosel-qapilari",
+      "title_az": "Fotosel qapıları",
+      "title_en": null,
+      "status": "title-only",
+      "description_az": null,
+      "features_az": [],
+      "source_url": "https://ozaluminum.az/az/service/fotosel-qapilari"
+    },
+    {
+      "id": "fire-exit-doors",
+      "slug": "yangin-kecid-qapilari",
+      "title_az": "Yanğın keçid qapıları",
+      "title_en": null,
+      "status": "title-only",
+      "description_az": null,
+      "features_az": [],
+      "source_url": "https://ozaluminum.az/az/service/yangin-kecid-qapilari"
+    },
+    {
+      "id": "ventilation-covers",
+      "slug": "havalandirma-qapaqlari",
+      "title_az": "Havalandırma qapaqları",
+      "title_en": null,
+      "status": "title-only",
+      "description_az": null,
+      "features_az": [],
+      "source_url": "https://ozaluminum.az/az/service/havalandirma-qapaqlari"
+    }
+  ],
+  "projects": [
+    {
+      "id": "sea-breeze-marina-village",
+      "name": "Sea Breeze Marina Village",
+      "description_az": "«Marina Village» dənizdən ilhamlanan bir ərazidir. Bu əsrarəngiz kompleks özündə yaxtalar üçün liman və yaşayış, həmçinin kommersiya tipli daşınmaz əmlakları birləşdirir.Gələcək sakinlər burada «Marina Village»-in Xəzərlə yuyulan iskələləli, şairanə dənizli və ya kanal mənzərəli mənzillərinə sahib ola bilərlər.",
+      "address_az": "Bakı şəhəri, Sabunçu r., Nardaran qəs., Sea Breeze",
+      "services": [
+        "ALÜMİNİUM CƏBHƏ",
+        "Alüminium pəncərə və qapılar"
+      ],
+      "content_status": "description-and-metadata",
+      "homepage_featured": true,
+      "image_urls": [
+        "https://ozaluminum.az/storage/71/marine.jpg"
+      ],
+      "source_url": "https://ozaluminum.az/az/project/sea-breeze-marina-village"
+    },
+    {
+      "id": "grand-restaurant",
+      "name": "Grand restaurant",
+      "description_az": "Günəşli günlərdən zövq almaq üçün mükəmməl olan sakit istirahət zonaları və barları olan üç açıq üzgüçülük hovuzu ilə əvvəlkindən daha çox asudə vaxt keçirin. Ailələr üçün təhlükəsiz və əyləncəli su oyunları üçün nəzərdə tutulmuş iki örtülü uşaq hovuzu mövcuddur. \"The Grand\" həyat tərzinizi yaxşılaşdırmaq üçün bir çox imkanlar təklif edir: restoran, butik mağazalar, geniş konfrans zalı, ən müasir fitness mərkəzi və rahatlatıcı spa. 24/7 qəbulu ilə hər zaman xidmətinizdədir. Hər bir mənzil, üç incə penthausla birlikdə, tam hazır vəziyyətdədir və interyerinizi zövqünüzə uyğunlaşdırmaq üçün mükəmməl kətanla təmin edir.",
+      "address_az": "Bakı şəhəri, Sabunçu r., Nardaran qəs., Sea Breeze",
+      "services": [
+        "Alkopan işləri",
+        "SKYLİGHT",
+        "Günəş qırıcılar",
+        "SÜRGÜ",
+        "ALÜMİNİUM CƏBHƏ",
+        "ALÜMİNİUM MƏHƏCCƏRLƏR",
+        "Havalandırma qapaqları"
+      ],
+      "content_status": "description-address-and-seven-service-links; company-delivered-scope-not-explicit",
+      "homepage_featured": true,
+      "image_urls": [
+        "https://ozaluminum.az/storage/67/grand1.webp"
+      ],
+      "source_url": "https://ozaluminum.az/az/project/grand-restaurant"
+    },
+    {
+      "id": "sea-breeze-harbour-residence",
+      "name": "Sea Breeze Harbour Residence",
+      "description_az": "Harbour Residence Sea Breeze-in ən mənzərəli hissəsində yerləşən kompleksdir. Layihə memarlığı ilə dünyanın ən dəbli liman şəhərlərinin atmosferini xatırladır. Kompleksdə sakinlər üçün böyük hovuz, kafe və restoranlar nəzərdə tutulub. Ümumilikdə, burda hərtərəfli infrastruktur rahatlığı təmin edəcək. Mənzillərin pəncərələrindən gələcəyin sahil şəhərinə möhtəşəm mənzərələr açılacaq.",
+      "address_az": "Bakı şəhəri, Sabunçu r., Nardaran qəs., Sea Breeze",
+      "services": [
+        "ALÜMİNİUM CƏBHƏ",
+        "Alüminium pəncərə və qapılar",
+        "SÜRGÜ",
+        "ALÜMİNİUM MƏHƏCCƏRLƏR",
+        "DEKORATİVE QUTU PROFİLLƏRİ"
+      ],
+      "content_status": "description-and-metadata",
+      "homepage_featured": true,
+      "image_urls": [
+        "https://ozaluminum.az/storage/61/harbour_residence.jpg"
+      ],
+      "source_url": "https://ozaluminum.az/az/project/sea-breeze-harbour-residence"
+    },
+    {
+      "id": "park-residences-2",
+      "name": "Park Residences 2",
+      "description_az": "“Park Residences-2” layihəsi “Sea Breeze” kompleksinin unikal layihələrindən biridir.Kompleksdə alıcılara sahəsi 55 m²-dən başlayan studiya, 2 və 3 otaqlı mənzillər təklif olunur. Müştəri arzularını və konseptuallığını nəzərə alaraq mənzillər seçimə görə təmirsiz və mebel daxil təmirli seçimlərlə satılır. Layihənin məhz kompleks sakinləri üçün nəzərdə tutulmuş hovuz, xüsusi parkinq və uşaqların güvənlə vaxt keçirəcəyi oyun meydançası kimi bir çox üstünlükləri var.",
+      "address_az": "Bakı şəhəri, Sabunçu r., Nardaran qəs., Sea Breeze",
+      "services": [
+        "ALÜMİNİUM CƏBHƏ",
+        "SÜRGÜ",
+        "TERRA COTTA İŞLƏRİ",
+        "DEKORATİVE QUTU PROFİLLƏRİ",
+        "ALÜMİNİUM MƏHƏCCƏRLƏR",
+        "c60 sistemi",
+        "Günəş qırıcılar",
+        "Alüminium pəncərə və qapılar",
+        "Fasad işləri"
+      ],
+      "content_status": "description-and-metadata",
+      "homepage_featured": true,
+      "image_urls": [
+        "https://ozaluminum.az/storage/56/park_residences_2.jpg"
+      ],
+      "source_url": "https://ozaluminum.az/az/project/park-residences-2"
+    },
+    {
+      "id": "gym-kids",
+      "name": "GYM KİDS",
+      "description_az": null,
+      "address_az": "Bakı, Azadlıq prospekti 143A",
+      "services": [
+        "Alkopan işləri",
+        "Alüminium pəncərə və qapılar",
+        "Fasad işləri"
+      ],
+      "content_status": "address-and-services-no-description",
+      "homepage_featured": true,
+      "image_urls": [
+        "https://ozaluminum.az/storage/28/gymkids.jpg"
+      ],
+      "source_url": "https://ozaluminum.az/az/project/gym-kids"
+    },
+    {
+      "id": "limon-restoran",
+      "name": "LİMON RESTORAN",
+      "description_az": null,
+      "address_az": "Cavadxan küçəsi, 143, Bakı",
+      "services": [
+        "Fasad işləri",
+        "Alüminium pəncərə və qapılar"
+      ],
+      "content_status": "address-and-services-no-description",
+      "homepage_featured": true,
+      "image_urls": [
+        "https://ozaluminum.az/storage/27/lr.jpg"
+      ],
+      "source_url": "https://ozaluminum.az/az/project/limon-restoran"
+    },
+    {
+      "id": "palm-beach",
+      "name": "PALM BEACH",
+      "description_az": null,
+      "address_az": "SEA BREEZE",
+      "services": [
+        "Alüminium pəncərə və qapılar",
+        "Fasad işləri"
+      ],
+      "content_status": "minimal-metadata-no-description",
+      "homepage_featured": false,
+      "image_urls": [],
+      "source_url": "https://ozaluminum.az/az/project/palm-beach"
+    },
+    {
+      "id": "skyline-hotel",
+      "name": "SKYLINE HOTEL",
+      "description_az": null,
+      "address_az": "SEA BREEZE",
+      "services": [
+        "Alüminium pəncərə və qapılar",
+        "Fasad işləri"
+      ],
+      "content_status": "minimal-metadata-no-description",
+      "homepage_featured": false,
+      "image_urls": [],
+      "source_url": "https://ozaluminum.az/az/project/skyline-hotel"
+    },
+    {
+      "id": "dream-hotel",
+      "name": "Dream Hotel",
+      "description_az": null,
+      "address_az": "Sea Breeze",
+      "services": [
+        "Fasad işləri",
+        "Alüminium pəncərə və qapılar"
+      ],
+      "content_status": "minimal-metadata-no-description",
+      "homepage_featured": false,
+      "image_urls": [],
+      "source_url": "https://ozaluminum.az/az/project/dream-hotel"
+    },
+    {
+      "id": "xetai-dost-merkezi",
+      "name": "XƏTAİ DOST MƏRKƏZİ",
+      "description_az": null,
+      "address_az": "Bakı, Xətai rayonu, Mehdi Mehdizadə küçəsi 31",
+      "services": [
+        "Fasad işləri",
+        "Alüminium pəncərə və qapılar",
+        "Arakəsmə sistemləri",
+        "Alkopan işləri"
+      ],
+      "content_status": "address-and-services-description-placeholder",
+      "homepage_featured": false,
+      "image_urls": [
+        "https://ozaluminum.az/storage/26/dm.webp"
+      ],
+      "source_url": "https://ozaluminum.az/az/project/xetai-dost-merkezi",
+      "image_association_status": "verified by source detail image: DOST sign/building visible"
+    },
+    {
+      "id": "ziraat-bank",
+      "name": "ZİRAAT BANK",
+      "description_az": null,
+      "address_az": "Bakı, Babək pr. 64A",
+      "services": [
+        "Alüminium pəncərə və qapılar"
+      ],
+      "content_status": "address-and-services-description-placeholder",
+      "homepage_featured": false,
+      "image_urls": [],
+      "source_url": "https://ozaluminum.az/az/project/ziraat-bank"
+    }
+  ],
+  "partners": [
+    "Çuhandaroğlu",
+    "Albond",
+    "Altis",
+    "Asaş",
+    "Bildex",
+    "Burak alüminyum",
+    "Metak",
+    "Pimapen",
+    "Rehau",
+    "Schüco"
+  ],
+  "testimonials": [
+    {
+      "name": "Elşən Məmmədov",
+      "role_company": "Tikinti meneceri, \"Baku Construction Group\"",
+      "rating_stars": 5,
+      "review_az": "Ozaluminum ilə üç layihədə işləmişik və hər dəfə keyfiyyətli material və dəqiq müddətlərlə bizi razı salıblar. Fasad işlərində peşəkarlıqları görünür — komanda çox məsuliyyətlidir.",
+      "image_visible": false
+    },
+    {
+      "name": "Aygün Rzayeva",
+      "role_company": "Mənzil sahibi, Bakı",
+      "rating_stars": 5,
+      "review_az": "Evimizin fasadını onlarla etdirdik. Həm qiymət uyğun oldu, həm də menecerlər hər sualımıza səbirlə cavab verdilər. Nəticə gözlədiyimizdən də yaxşı alındı.",
+      "image_visible": false
+    },
+    {
+      "name": "Tural Hüseynov",
+      "role_company": "Sahibkar, \"Hüseynov Development\"",
+      "rating_stars": 5,
+      "review_az": "Ofis binamızın alüminium fasad işini Ozaluminuma tapşırdıq. Vaxtında təhvil verildi, materialların keyfiyyəti isə rəqabətdə fərqləndirici amil oldu. Növbəti layihəmizdə də onlarla işləyəcəyik.",
+      "image_visible": false
+    },
+    {
+      "name": "Seymur Aliyev",
+      "role_company": "Proqramçı",
+      "rating_stars": 5,
+      "review_az": "Keyfiyyətli alüminium sistemləri və əla müştəri xidməti! Qiymət və keyfiyyət nisbəti tam üst-üstə düşür. Çox razı qaldıq, hər kəsə məsləhət görürəm.\"",
+      "image_visible": true,
+      "image_alt": "Seymur Aliyev"
+    }
+  ],
+  "statistics": {
+    "experience_years": "9",
+    "completed_projects": "90+",
+    "employees": "100+",
+    "status": "Source claims; owner approval required."
+  },
+  "advantages": [
+    {
+      "title": "Premium Xidmət",
+      "description": "Yüksək keyfiyyətli alüminium fasad həlləri ilə müştərilərimizə peşəkar xidmət göstəririk."
+    },
+    {
+      "title": "Vaxtında Çatdırılma",
+      "description": "Mütəxəssislərimiz layihənizi müəyyən edilmiş müddət ərzində tam və vaxtında yekunlaşdırır."
+    },
+    {
+      "title": "Səmimi Menecerlər",
+      "description": "Səmimi və təcrübəli komandamız layihə və sifarişlərinizlə bağlı sizə hər zaman dəstək göstərir."
+    },
+    {
+      "title": "Keyfiyyətli Materiallar",
+      "description": "Bütün alüminium fasad sistemlərimiz yalnız yüksək keyfiyyətli və davamlı materiallardan hazırlanır."
+    },
+    {
+      "title": "Uyğun Qiymətlər",
+      "description": "Fasad və alüminium sistemlərimiz münasib qiymətlərlə təklif olunur ki, keyfiyyət hər kəs üçün əlçatan olsun."
+    }
+  ],
+  "contact": {
+    "phones": [
+      "+994 70 238 66 38",
+      "+994 70 238 66 48"
+    ],
+    "email": "info@ozaluminum.az",
+    "office_address": {
+      "label": "Main contact address / office",
+      "value": "Zaur Nudiraliyev Street 79, Narimanov District, Baku, Azerbaijan",
+      "source_text_az": "Bakı ş, Nərimanov ray, Zaur Nudiraliyev küç 79"
+    },
+    "showroom_address": {
+      "label": "Showroom",
+      "value": "Ziya Bunyadov Avenue 67A, Binagadi District, Baku, Azerbaijan",
+      "source_text_az": "Bakı şəhəri Binəqədi rayonu Ziya Bünyadov prospekti 67A"
+    },
+    "contact_form_fields": [
+      "Name",
+      "Email",
+      "Phone",
+      "Message"
+    ],
+    "review_form_fields": [
+      "Name and surname",
+      "Position / Company",
+      "Review",
+      "Rating",
+      "Image upload"
+    ],
+    "form_submission_backend": "Not verified; do not assume working backend."
+  },
+  "language_status": {
+    "az": "18 services and 11 projects audited",
+    "en": "3 routes sampled; partially untranslated",
+    "ru": "route could not be retrieved; status unconfirmed"
+  }
+}

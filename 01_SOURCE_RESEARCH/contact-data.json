@@ -1,0 +1,35 @@
+{
+  "source_home": "https://ozaluminum.az/az",
+  "source_contact": "https://ozaluminum.az/az/contact",
+  "data": {
+    "phones": [
+      "+994 70 238 66 38",
+      "+994 70 238 66 48"
+    ],
+    "email": "info@ozaluminum.az",
+    "office_address": {
+      "label": "Main contact address / office",
+      "value": "Zaur Nudiraliyev Street 79, Narimanov District, Baku, Azerbaijan",
+      "source_text_az": "Bakı ş, Nərimanov ray, Zaur Nudiraliyev küç 79"
+    },
+    "showroom_address": {
+      "label": "Showroom",
+      "value": "Ziya Bunyadov Avenue 67A, Binagadi District, Baku, Azerbaijan",
+      "source_text_az": "Bakı şəhəri Binəqədi rayonu Ziya Bünyadov prospekti 67A"
+    },
+    "contact_form_fields": [
+      "Name",
+      "Email",
+      "Phone",
+      "Message"
+    ],
+    "review_form_fields": [
+      "Name and surname",
+      "Position / Company",
+      "Review",
+      "Rating",
+      "Image upload"
+    ],
+    "form_submission_backend": "Not verified; do not assume working backend."
+  }
+}

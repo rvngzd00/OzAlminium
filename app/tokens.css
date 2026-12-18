@@ -1,0 +1,30 @@
+:root {
+  --color-canvas: #edeae3;
+  --color-paper: #faf9f6;
+  --color-graphite: #172327;
+  --color-slate: #53636b;
+  --color-aluminium: #aeb8bc;
+  --color-blue: #112d39;
+  --color-copper: #914b2b;
+  --color-stone: #d8d1c6;
+  --color-line: #dadbd7;
+  --color-success: #2f6a54;
+  --color-error: #a63d36;
+  --font-display: 'DM Sans', sans-serif;
+  --font-body: 'DM Sans', sans-serif;
+  --font-serif: 'Source Serif 4', Georgia, serif;
+  --font-technical: 'IBM Plex Mono', monospace;
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 20px;
+  --space-6: 24px;
+  --space-8: 32px;
+  --space-10: 40px;
+  --space-12: 48px;
+  --space-16: 64px;
+  --space-20: 80px;
+  --space-24: 96px;
+  --container-max: 1440px;
+}

@@ -1,0 +1,103 @@
+{
+  "status": "planning-only; no GLB engineering models produced",
+  "items": [
+    {
+      "id": "hero-building",
+      "deliverable": "Homepage architectural hero scene",
+      "format": "GLB + AVIF/WebP poster",
+      "model_type": "conceptual or client-approved geometry",
+      "geometry": "Envelope with readable mullion rhythm and façade zones; named clickable nodes only where required.",
+      "polygon_budget": "<=120k desktop; <=60k mobile LOD",
+      "file_budget": "<=4 MB GLB; poster <=350 KB",
+      "textures": "1K KTX2/BasisU; 2K only if necessary",
+      "status": "not produced"
+    },
+    {
+      "id": "building-explorer",
+      "deliverable": "Interactive 3D building explorer",
+      "format": "GLB",
+      "model_type": "conceptual until geometry approved",
+      "geometry": "Semantic nodes for each hotspot; 10 or fewer meaningful first-release hotspots; mobile LOD.",
+      "polygon_budget": "<=180k desktop; <=70k mobile LOD",
+      "file_budget": "<=8 MB total scene, defer load",
+      "textures": "KTX2/BasisU, 1K default",
+      "status": "not produced"
+    },
+    {
+      "id": "window-profile",
+      "deliverable": "Window profile cross-section/360",
+      "format": "GLB",
+      "model_type": "engineering-accurate only with manufacturer CAD",
+      "geometry": "Separate profile/glass/parts only if source confirms.",
+      "polygon_budget": "<=45k",
+      "file_budget": "<=2 MB",
+      "textures": "PBR metal/roughness",
+      "status": "not produced"
+    },
+    {
+      "id": "door-sliding",
+      "deliverable": "Door/sliding assembly",
+      "format": "GLB",
+      "model_type": "approved CAD required for accuracy",
+      "geometry": "Frame, sash, glazing, tracks as separately selectable nodes if validated.",
+      "polygon_budget": "<=65k",
+      "file_budget": "<=2.5 MB",
+      "textures": "1K KTX2 material variants",
+      "status": "not produced"
+    },
+    {
+      "id": "facade-assembly",
+      "deliverable": "Curtain-wall/façade assembly",
+      "format": "GLB",
+      "model_type": "approved shop drawings required",
+      "geometry": "Mullions, transoms, glazing and brackets must match approved details.",
+      "polygon_budget": "<=90k",
+      "file_budget": "<=3.5 MB",
+      "textures": "shared PBR materials, KTX2",
+      "status": "not produced"
+    },
+    {
+      "id": "railing-assembly",
+      "deliverable": "Aluminium railing",
+      "format": "GLB",
+      "model_type": "conceptual until CAD provided",
+      "geometry": "Anchorage and variants only when confirmed.",
+      "polygon_budget": "<=35k",
+      "file_budget": "<=1.5 MB",
+      "textures": "metal/glass PBR",
+      "status": "not produced"
+    },
+    {
+      "id": "skylight-assembly",
+      "deliverable": "Skylight structure",
+      "format": "GLB",
+      "model_type": "conceptual or approved drawing",
+      "geometry": "Frame, glazing, drainage only with verified assembly details.",
+      "polygon_budget": "<=55k",
+      "file_budget": "<=2 MB",
+      "textures": "1K KTX2",
+      "status": "not produced"
+    },
+    {
+      "id": "exploded-window",
+      "deliverable": "Exploded view of one verified assembly",
+      "format": "GLB + source file",
+      "model_type": "illustrative until technical approval",
+      "geometry": "Named parts, exploded transforms, no invented components.",
+      "polygon_budget": "<=60k",
+      "file_budget": "<=2.5 MB",
+      "textures": "simple PBR; labels in HTML",
+      "status": "not produced"
+    }
+  ],
+  "pipeline": [
+    "Collect native CAD/STEP/IGES/FBX under owner permission.",
+    "Confirm units, coordinate system and assembly variant with reviewer.",
+    "Clean topology and remove hidden geometry; keep selectable parts separate.",
+    "UV unwrap visible surfaces and assign PBR materials.",
+    "Export GLB; compress geometry with Meshopt and/or Draco; transcode textures to KTX2.",
+    "Create mobile LOD and static poster.",
+    "Test desktop, mobile Safari and Android Chrome.",
+    "Record source, reviewer, approval date, hash, polygon count and file size."
+  ]
+}

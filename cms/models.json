@@ -1,0 +1,148 @@
+[
+  {
+    "id": "building",
+    "status": "conceptual",
+    "source": "scripts/models.mjs",
+    "approvedBy": null,
+    "approvedAt": null,
+    "triangles": 2316,
+    "bytes": 65244,
+    "checksum": "09a06a8b91491bfacd5fd2eb33b00c41c5b8728231bccdc9fa9b6bc6c7ffab7c",
+    "registry": [
+      {
+        "serviceId": "aluminium-facade",
+        "node": "aluminium-facade",
+        "position": [
+          -2.2,
+          0.3,
+          2
+        ],
+        "status": "illustrative-application"
+      },
+      {
+        "serviceId": "aluminum-windows-and-doors",
+        "node": "aluminum-windows-and-doors",
+        "position": [
+          0.1,
+          -1.62,
+          2.1
+        ],
+        "status": "illustrative-application"
+      },
+      {
+        "serviceId": "sun-breakers",
+        "node": "sun-breakers",
+        "position": [
+          2.45,
+          0.52,
+          2.45
+        ],
+        "status": "illustrative-application"
+      },
+      {
+        "serviceId": "skylight",
+        "node": "skylight",
+        "position": [
+          -0.2,
+          2.97,
+          -0.5
+        ],
+        "status": "illustrative-application"
+      },
+      {
+        "serviceId": "acp-works",
+        "node": "acp-works",
+        "position": [
+          4,
+          0,
+          0
+        ],
+        "status": "illustrative-application"
+      }
+    ]
+  },
+  {
+    "id": "building-mobile",
+    "status": "conceptual",
+    "source": "scripts/models.mjs",
+    "approvedBy": null,
+    "approvedAt": null,
+    "triangles": 1680,
+    "bytes": 53172,
+    "checksum": "831d8d3fcb24f7b152cd4ad5189ccf6a260f56e4ab76558a8aed9b7e577b925f",
+    "registry": [
+      {
+        "serviceId": "aluminium-facade",
+        "node": "aluminium-facade",
+        "position": [
+          -2.2,
+          0.3,
+          2
+        ],
+        "status": "illustrative-application"
+      },
+      {
+        "serviceId": "aluminum-windows-and-doors",
+        "node": "aluminum-windows-and-doors",
+        "position": [
+          0.1,
+          -1.62,
+          2.1
+        ],
+        "status": "illustrative-application"
+      },
+      {
+        "serviceId": "sun-breakers",
+        "node": "sun-breakers",
+        "position": [
+          2.45,
+          0.52,
+          2.45
+        ],
+        "status": "illustrative-application"
+      },
+      {
+        "serviceId": "skylight",
+        "node": "skylight",
+        "position": [
+          -0.2,
+          2.97,
+          -0.5
+        ],
+        "status": "illustrative-application"
+      },
+      {
+        "serviceId": "acp-works",
+        "node": "acp-works",
+        "position": [
+          4,
+          0,
+          0
+        ],
+        "status": "illustrative-application"
+      }
+    ]
+  },
+  {
+    "id": "profile",
+    "status": "conceptual",
+    "source": "scripts/models.mjs",
+    "approvedBy": null,
+    "approvedAt": null,
+    "triangles": 1440,
+    "bytes": 23860,
+    "checksum": "93f9de20cdd27b700053a241f167769882a241a63ccba6242f0293ca18b8f219",
+    "registry": [
+      {
+        "serviceId": "decorative-box-profiles",
+        "node": "decorative-box-profiles",
+        "position": [
+          0,
+          0,
+          3.55
+        ],
+        "status": "illustrative-application"
+      }
+    ]
+  }
+]

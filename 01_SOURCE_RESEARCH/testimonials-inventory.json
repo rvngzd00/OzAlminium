@@ -1,0 +1,36 @@
+{
+  "source": "https://ozaluminum.az/az",
+  "count": 4,
+  "rating_note": "Each review shows five filled stars. Text and identities transcribed from the live homepage. Confirm customer consent before relaunch.",
+  "records": [
+    {
+      "name": "Elşən Məmmədov",
+      "role_company": "Tikinti meneceri, \"Baku Construction Group\"",
+      "rating_stars": 5,
+      "review_az": "Ozaluminum ilə üç layihədə işləmişik və hər dəfə keyfiyyətli material və dəqiq müddətlərlə bizi razı salıblar. Fasad işlərində peşəkarlıqları görünür — komanda çox məsuliyyətlidir.",
+      "image_visible": false
+    },
+    {
+      "name": "Aygün Rzayeva",
+      "role_company": "Mənzil sahibi, Bakı",
+      "rating_stars": 5,
+      "review_az": "Evimizin fasadını onlarla etdirdik. Həm qiymət uyğun oldu, həm də menecerlər hər sualımıza səbirlə cavab verdilər. Nəticə gözlədiyimizdən də yaxşı alındı.",
+      "image_visible": false
+    },
+    {
+      "name": "Tural Hüseynov",
+      "role_company": "Sahibkar, \"Hüseynov Development\"",
+      "rating_stars": 5,
+      "review_az": "Ofis binamızın alüminium fasad işini Ozaluminuma tapşırdıq. Vaxtında təhvil verildi, materialların keyfiyyəti isə rəqabətdə fərqləndirici amil oldu. Növbəti layihəmizdə də onlarla işləyəcəyik.",
+      "image_visible": false
+    },
+    {
+      "name": "Seymur Aliyev",
+      "role_company": "Proqramçı",
+      "rating_stars": 5,
+      "review_az": "Keyfiyyətli alüminium sistemləri və əla müştəri xidməti! Qiymət və keyfiyyət nisbəti tam üst-üstə düşür. Çox razı qaldıq, hər kəsə məsləhət görürəm.\"",
+      "image_visible": true,
+      "image_alt": "Seymur Aliyev"
+    }
+  ]
+}

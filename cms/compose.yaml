@@ -1,0 +1,31 @@
+services:
+  db:
+    image: postgres:18.4
+    environment:
+      POSTGRES_PASSWORD: ${DB_PASSWORD:?required}
+      POSTGRES_DB: ozaluminum
+    ports: ['127.0.0.1:55432:5432']
+    volumes: [database:/var/lib/postgresql]
+    healthcheck:
+      test: ["CMD", "pg_isready", "-U", "postgres", "-d", "ozaluminum"]
+      interval: 5s
+      retries: 12
+  studio:
+    image: directus/directus:12.7.0
+    depends_on:
+      db: {condition: service_healthy}
+    ports: ['127.0.0.1:8055:8055']
+    environment:
+      SECRET: ${DIRECTUS_SECRET:?required}
+      ADMIN_EMAIL: ${ADMIN_EMAIL:?required}
+      ADMIN_PASSWORD: ${ADMIN_PASSWORD:?required}
+      DB_CLIENT: pg
+      DB_HOST: db
+      DB_DATABASE: ozaluminum
+      DB_USER: postgres
+      DB_PASSWORD: ${DB_PASSWORD:?required}
+      TELEMETRY: "false"
+    volumes: [studio:/directus/uploads]
+volumes:
+  database:
+  studio:

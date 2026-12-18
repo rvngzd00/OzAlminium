@@ -1,0 +1,20 @@
+:root {
+  --color-canvas: #F7F5F0;
+  --color-paper: #FCFBF8;
+  --color-graphite: #252B2F;
+  --color-slate: #53636B;
+  --color-aluminium: #AEB8BC;
+  --color-blue: #183F55;
+  --color-copper: #B86D4D;
+  --color-stone: #D8D1C6;
+  --color-line: #DADBD7;
+  --color-success: #2F6A54;
+  --color-error: #A63D36;
+  --font-display: "Manrope", sans-serif;
+  --font-body: "IBM Plex Sans", sans-serif;
+  --font-technical: "IBM Plex Mono", monospace;
+  --space-1: 4px; --space-2: 8px; --space-3: 12px; --space-4: 16px;
+  --space-5: 20px; --space-6: 24px; --space-8: 32px; --space-10: 40px;
+  --space-12: 48px; --space-16: 64px; --space-20: 80px; --space-24: 96px;
+  --container-max: 1440px;
+}

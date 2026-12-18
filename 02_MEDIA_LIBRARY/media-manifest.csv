@@ -1,0 +1,11 @@
+﻿asset_id,asset_kind,associated_entity,source_url,source_filename,format,dimensions,local_path,download_status,notes
+SRC-001,project photo,Sea Breeze Marina Village,https://ozaluminum.az/storage/71/marine.jpg,marine.jpg,jpg,not exposed,,URL found; binary not downloaded,Verify project association and download original.
+SRC-002,project photo,Grand restaurant,https://ozaluminum.az/storage/67/grand1.webp,grand1.webp,webp,not exposed,,URL found; binary not downloaded,Verify project association and download original.
+SRC-003,project photo,Sea Breeze Harbour Residence,https://ozaluminum.az/storage/61/harbour_residence.jpg,harbour_residence.jpg,jpg,not exposed,,URL found; binary not downloaded,Verify project association and download original.
+SRC-004,project photo,Park Residences 2,https://ozaluminum.az/storage/56/park_residences_2.jpg,park_residences_2.jpg,jpg,not exposed,,URL found; binary not downloaded,Verify project association and download original.
+SRC-005,project photo,GYM KİDS,https://ozaluminum.az/storage/28/gymkids.jpg,gymkids.jpg,jpg,not exposed,,URL found; binary not downloaded,Verify project association and download original.
+SRC-006,project photo,LİMON RESTORAN,https://ozaluminum.az/storage/27/lr.jpg,lr.jpg,jpg,not exposed,,URL found; binary not downloaded,Verify project association and download original.
+SRC-007,project photo,XƏTAİ DOST MƏRKƏZİ (visually confirmed),https://ozaluminum.az/storage/26/dm.webp,dm.webp,webp,not exposed,,URL found; binary not downloaded,Image was opened from the Xətai DOST detail route; visible DOST building signage confirms association. Binary file still not downloaded.
+GEN-001,generated concept,Homepage hero visual,,ozaluminum-hero-concept.png,png,1672x941,02_MEDIA_LIBRARY/generated-concept-visuals/ozaluminum-hero-concept.png,local file included,Generated artwork; not a real company project.
+LOGO-001,partner logos,10 listed partners,https://ozaluminum.az/az,,unknown,unknown,,not exposed,Retrieve original logo files and confirm usage rights.
+REVIEW-001,reviewer image,Seymur Aliyev,https://ozaluminum.az/az,,unknown,unknown,,not exposed,Image alt label visible; binary URL not retrieved.

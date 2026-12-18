@@ -1,0 +1,16 @@
+
+> browser
+> node tests/browser.mjs
+
+PASS hero, mega menu, deferred models
+PASS click-through solutions 18
+PASS click-through projects 11
+PASS search, filter, locale switch, gallery
+PASS drawer and focus return
+PASS WebGL, presets, touch, keyboard and disposal building
+PASS WebGL, presets, touch, keyboard and disposal profile
+PASS selection to inquiry, validation and contact links
+PASS motion, unavailable WebGL, failed model
+PASS JS-disabled service and project content
+AXE []
+CONSOLE []

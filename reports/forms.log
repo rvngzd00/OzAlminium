@@ -1,0 +1,16 @@
+
+> forms
+> node tests/forms.mjs
+
+PASS filesystem persistence, 3 test notifications, private images, pending review, failed dispatch, invalid values, honeypot, rate and file checks
+
+> form-browser
+> node tests/form-browser.mjs
+
+PASS browser to local durable storage and test mail contact
+PASS browser to local durable storage and test mail project
+PASS browser to local durable storage and test mail review
+PASS PostgreSQL persistence, 3 test notifications, private images, pending review, failed dispatch, invalid values, honeypot, rate and file checks
+PASS browser to local durable storage and test mail contact PostgreSQL
+PASS browser to local durable storage and test mail project PostgreSQL
+PASS browser to local durable storage and test mail review PostgreSQL
