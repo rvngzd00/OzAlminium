@@ -429,166 +429,6 @@ dialog[open],
 .mega {
   animation: appear 0.38s var(--ease);
 }
-.hero {
-  background: #172427;
-  color: #fff;
-  isolation: isolate;
-  position: relative;
-  overflow: hidden;
-}
-.heroInner {
-  display: flex;
-  flex-direction: column;
-  justify-content: center;
-  position: relative;
-  min-height: clamp(710px, 100svh, 1120px);
-  padding: calc(var(--nav) + 60px) 0 166px;
-}
-.vista,
-.hero:after {
-  position: absolute;
-  inset: 0;
-  z-index: -1;
-}
-.vista {
-  opacity: 0;
-  transition: opacity 1.05s var(--ease);
-}
-.vista.active {
-  opacity: 1;
-}
-.vista img {
-  transition: transform 9s linear;
-  object-position: 55% 0;
-  filter: saturate(0.8);
-}
-.vista.active img {
-  transform: scale(1.055);
-}
-.hero:after {
-  content: '';
-  background:
-    linear-gradient(90deg, rgba(8, 20, 26, 0.76), rgba(8, 20, 26, 0.55) 46%, rgba(8, 20, 26, 0.05) 83%),
-    linear-gradient(
-      180deg,
-      rgba(8, 18, 23, 0.7),
-      transparent 30%,
-      transparent 56%,
-      rgba(6, 15, 20, 0.78)
-    );
-}
-.intro {
-  max-width: max-content;
-}
-.intro h1 {
-  font-size: clamp(54px, 6.35vw, 110px);
-  font-weight: 420;
-  letter-spacing: -0.043em;
-  line-height: 1.04;
-  animation: appear 0.7s var(--ease);
-}
-.intro em {
-  display: block;
-  color: #f7ecdb;
-  font-size: 1.045em;
-  letter-spacing: -0.04em;
-}
-.intro .eyebrow {
-  color: white;
-  letter-spacing: 0.16em;
-  margin-bottom: 32px;
-}
-.intro .eyebrow:before {
-  background: #e7ad7f;
-  width: 54px;
-  height: 2px;
-}
-.intro p {
-  color: white;
-  max-width: 25em;
-  font-size: clamp(17px, 1.35vw, 23px);
-  line-height: 1.52;
-  margin: 26px 0 36px;
-  animation: appear 0.85s var(--ease);
-}
-.intro .button,
-.hero .circle:hover {
-  color: var(--ink);
-  background: var(--sheet);
-  border-color: white;
-}
-.intro .button:hover {
-  background: #f0d7b6;
-}
-.intro .textlink {
-  border-color: #fffa;
-}
-.intro .textlink:hover {
-  border-color: white;
-  color: #f3ddc1;
-}
-.controls {
-  position: absolute;
-  inset: auto 0 clamp(32px, 5.6vh, 72px);
-  gap: 10px;
-}
-.stepper {
-  gap: 12px;
-  font-size: 14px;
-  letter-spacing: 0.04em;
-}
-.stepper .circle {
-  border-color: #ffffff80;
-  width: 52px;
-  min-height: 52px;
-}
-.stepper span {
-  margin-left: 22px;
-}
-.progress {
-  gap: 4px;
-}
-.progress button {
-  width: clamp(36px, 4vw, 85px);
-}
-.progress i,
-.progress b {
-  height: 2px;
-  width: 100%;
-  background: #ffffff65;
-  display: block;
-}
-.progress .filled,
-.progress b {
-  background: white;
-}
-.progress b {
-  transform-origin: left;
-}
-.progress b.playing {
-  animation: fill var(--duration) linear;
-}
-.toggle {
-  width: 44px;
-}
-.toggle:hover {
-  color: #ffd4b0;
-}
-.previews {
-  gap: 14px;
-}
-.previews button {
-  width: clamp(85px, 8.2vw, 150px);
-  aspect-ratio: 1.58;
-  opacity: 0.73;
-  padding: 4px;
-  border: 1px solid transparent;
-}
-.previews button[aria-current='true'],
-.previews button:hover {
-  opacity: 1;
-  border-color: #fff;
-}
 @keyframes fill {
   from {
     transform: scaleX(0);
@@ -636,18 +476,6 @@ dialog[open],
     display: flex;
     width: 44px;
   }
-  .intro h1 {
-    font-size: 8.1vw;
-  }
-  .previews {
-    gap: 4px;
-  }
-  .stepper {
-    gap: 8px;
-  }
-  .stepper span {
-    margin-left: 6px;
-  }
 }
 @media (max-width: 699px) {
   :root {
@@ -661,8 +489,7 @@ dialog[open],
   .brand svg {
     width: 32px;
   }
-  .utility .button,
-  .previews {
+  .utility .button {
     display: none;
   }
   .utility {
@@ -673,63 +500,6 @@ dialog[open],
   }
   .top {
     gap: 6px;
-  }
-
-  .heroInner {
-    min-height: max(650px, 100svh);
-    padding: calc(var(--nav) + 124px) 0 130px;
-    justify-content: flex-end;
-  }
-  .hero:after {
-    background: linear-gradient(180deg, #091821bf, transparent 23%, #09182185 44%, #08151bee);
-  }
-  .vista img {
-    object-position: 68% 50%;
-  }
-  .intro h1 {
-    font-size: 9.55vw;
-    letter-spacing: -0.043em;
-  }
-  .intro em {
-    font-size: 1.17em;
-  }
-  .intro .eyebrow {
-    font-size: 10px;
-    margin-bottom: 22px;
-  }
-  .intro p {
-    margin: 20px 0 26px;
-    max-width: 21em;
-    font-size: 16px;
-  }
-  .intro .actions {
-    gap: 18px;
-  }
-  .intro .button,
-  .intro .textlink {
-    font-size: 14px;
-  }
-  .intro .button {
-    padding: 0 17px;
-    gap: 15px;
-    min-height: 50px;
-  }
-  .controls {
-    bottom: 32px;
-  }
-  .stepper {
-    width: 100%;
-    font-size: 12px;
-  }
-  .stepper .circle {
-    width: 44px;
-    min-height: 44px;
-  }
-  .progress {
-    flex: 1;
-  }
-  .progress button {
-    width: 100%;
   }
 
   .sectionHead {
@@ -748,16 +518,6 @@ dialog[open],
   }
   .utility {
     gap: 2px;
-  }
-  .intro .button {
-    gap: 8px;
-    padding: 0 11px;
-  }
-  .intro .actions {
-    gap: 12px;
-  }
-  .intro .textlink {
-    font-size: 13px;
   }
 }
 .lead {

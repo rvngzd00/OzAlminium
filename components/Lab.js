@@ -1,7 +1,8 @@
 'use client'
 import { useEffect, useRef, useState } from 'react'
 import { brief, dual, number, types } from '../lib/shared'
-import { zones, profile } from '../lib/hotspots'
+import { study, finishes as swatches } from '../lib/section'
+import { zones } from '../lib/hotspots'
 import PhotoExplorer from './PhotoExplorer'
 import { Photo, Action, Icon } from './ui'
 function Viewer(props) {
@@ -9,10 +10,12 @@ function Viewer(props) {
   const product = mode === 5,
     t = dual(l),
     kind = product ? 'profile' : 'building'
-  const model = product ? assembly : null
-  const parts = model ? model.parts : product ? profile : zones
+  const model = product ? assembly || study : null
+  const parts = model?.parts || zones
   const [sel, choose] = useState(0),
     [state, set] = useState('idle'),
+    [finish, changeFinish] = useState(0),
+    [full, fullscreen] = useState(false),
     [amount, expand] = useState(0),
     [photoSelection, selectPhoto] = useState(0),
     el = useRef(),
@@ -22,16 +25,22 @@ function Viewer(props) {
   useEffect(() => {
     const motion = matchMedia('(prefers-reduced-motion: reduce)')
     const sync = () => set(motion.matches ? 'reduced' : 'idle')
-    sync()
+    if (product && location.hash === '#model') set('loading')
+    else sync()
     motion.addEventListener('change', sync)
     return () => motion.removeEventListener('change', sync)
+  }, [product])
+  useEffect(() => {
+    const update = () => fullscreen(!!document.fullscreenElement)
+    document.addEventListener('fullscreenchange', update)
+    return () => document.removeEventListener('fullscreenchange', update)
   }, [])
   const active = state === 'ready' || state === 'loading'
   useEffect(() => {
     if (!active) return
     const stage = el.current
     stage.focus({ preventScroll: true })
-    stage.scrollIntoView({ block: 'center', behavior: 'instant' })
+    stage.closest('.lab').scrollIntoView({ block: 'start', behavior: 'instant' })
     const controller = new AbortController(),
       fail = () => {
         if (!controller.signal.aborted) set('fallback')
@@ -53,8 +62,13 @@ function Viewer(props) {
   }, [active, model, parts, kind, product])
   useEffect(() => {
     api.current?.select(sel)
+  }, [sel, state])
+  useEffect(() => {
     api.current?.explode(amount)
-  }, [sel, state, amount])
+  }, [amount, state])
+  useEffect(() => {
+    if (model === study) api.current?.finish(finish)
+  }, [finish, state, model])
   if (!active)
     return (
       <>
@@ -67,7 +81,7 @@ function Viewer(props) {
           {...props}
           index={photoSelection}
           set={selectPhoto}
-          canOpen={state === 'idle'}
+          canOpen={state === 'idle' || (product && state === 'reduced')}
           open={() => {
             choose(0)
             expand(0)
@@ -78,12 +92,13 @@ function Viewer(props) {
     )
   const ready = state === 'ready'
   const label = (i) => parts[i].label?.[l] || list[i].label
-  const note = model
-    ? model.source
-    : t(
-        'İllüstrativ model. Mühəndislik spesifikasiyası üçün nəzərdə tutulmayıb.',
-        'Illustrative model — not for engineering specification.',
-      )
+  const note =
+    assembly && product
+      ? model.source
+      : t(
+          'İllüstrativ model. Mühəndislik spesifikasiyası üçün nəzərdə tutulmayıb.',
+          'Illustrative model — not for engineering specification.',
+        )
   const positions = [
     [25, 46],
     [42, 76],
@@ -99,7 +114,7 @@ function Viewer(props) {
             <span className="eyebrow">{links[3].title}</span>
             <h2>
               {product
-                ? model
+                ? assembly
                   ? t('Profilin görünüşü', 'Profile views')
                   : t('Konseptual profil', 'Conceptual profile')
                 : t('Konseptual bina', 'Conceptual building')}
@@ -109,8 +124,8 @@ function Viewer(props) {
             {t('Siyahıya keç', 'View as list')}
           </Action>
         </div>
-        <div className="viewer">
-          <div>
+        <div className="viewer modelView" id="model">
+          <div className="workbench">
             <div className="stage" ref={el} tabIndex={-1} role="group" aria-label={links[mode].title}>
               {!ready && <Photo image={s.photos[0]} />}
               {!product &&
@@ -121,6 +136,9 @@ function Viewer(props) {
                     aria-pressed={i === sel}
                     className="mark"
                     style={{ left: positions[i][0] + '%', top: positions[i][1] + '%' }}
+                    onPointerEnter={(e) => {
+                      if (e.pointerType === 'mouse') choose(i)
+                    }}
                     onClick={() => choose(i)}
                   >
                     {number(i + 1)}
@@ -146,6 +164,7 @@ function Viewer(props) {
                       onClick={() => {
                         api.current.move(key)
                         if (key === 'reset') {
+                          changeFinish(0)
                           expand(0)
                           choose(0)
                         }
@@ -157,6 +176,19 @@ function Viewer(props) {
                 </>
               ) : (
                 t('Yüklənir…', 'Loading…')
+              )}
+              {ready && document.fullscreenEnabled && (
+                <button
+                  aria-label={
+                    full ? t('Tam ekrandan çıx', 'Exit full screen') : t('Tam ekran', 'Full screen')
+                  }
+                  onClick={async () => {
+                    if (full) await document.exitFullscreen()
+                    else await el.current.parentElement.requestFullscreen()
+                  }}
+                >
+                  <Icon name={full ? 'close' : 'full'} />
+                </button>
               )}
               <button onClick={() => set('idle')}>{t('Fotolar', 'Photos')}</button>
             </div>
@@ -178,23 +210,37 @@ function Viewer(props) {
                 </label>
               </div>
             )}
+            {model === study && ready && (
+              <div className="finishes">
+                <span>
+                  {t('Konseptual səth', 'Concept finish')} ·{' '}
+                  <strong>{swatches[finish][l === 'az' ? 0 : 1]}</strong>
+                </span>
+                <div>
+                  {swatches.map(([az, en, color], i) => (
+                    <button
+                      key={en}
+                      aria-pressed={i === finish}
+                      title={t(az, en)}
+                      aria-label={t(az, en)}
+                      onClick={() => changeFinish(i)}
+                      style={{ '--sample': color }}
+                    />
+                  ))}
+                </div>
+              </div>
+            )}
             <p>{note}</p>
           </div>
           <div id="components" tabIndex="-1">
-            <noscript>
-              {list.map((a) => (
-                <a key={a.id} href={a.path} className="row">
-                  {a.label}
-                </a>
-              ))}
-            </noscript>
             {parts.map((p, i) => (
               <button key={p.node} className="row" aria-pressed={sel === i} onClick={() => choose(i)}>
                 {label(i)}
-                <Icon name="arrow" />
+                <Icon name={sel === i ? 'minus' : 'plus'} />
               </button>
             ))}
-            <div aria-live="polite">
+            <div className="explanation" key={sel} aria-live="polite">
+              {!product && <Photo image={s.photos[0]} sizes="340px" />}
               <p>
                 {parts[sel].description?.[l] ||
                   s.description ||
@@ -207,14 +253,6 @@ function Viewer(props) {
                 </Action>
               </div>
             </div>
-            {product && !model && (
-              <p>
-                {t(
-                  'Yığım sxemi texniki təsdiq gözləyir.',
-                  'Exploded view awaits a verified assembly sequence.',
-                )}
-              </p>
-            )}
           </div>
         </div>
       </div>

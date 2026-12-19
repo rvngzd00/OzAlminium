@@ -1,0 +1,6 @@
+
+> test
+> node tests/check.mjs
+
+PASS source diff, gaps, associations, claims, hashes 66 assets, 256 variants, 3 GLBs
+PASS 76 routes with unique metadata and H1, sitemap, noindex, links, localization scan, 58 direct 301s, 404s and public APIs

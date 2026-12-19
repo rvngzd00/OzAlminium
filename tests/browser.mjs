@@ -94,6 +94,7 @@ try {
     const snap = async () => await by('canvas').screenshot()
     const before = await snap()
     await by('[aria-label="Rotate right"]').tap()
+    await p.waitForTimeout(620)
     assert(!before.equals(await snap()))
     await by('[aria-label="Zoom in"]').focus()
     await p.keyboard.press('Enter')

@@ -118,12 +118,17 @@ export default function PhotoExplorer({
         })
         .filter((p) => p.gallery.length)
     : [
-        [0, 53, 18],
-        [1, 40, 82],
-        [3, 65, 57],
-      ].map(([n, x, y]) => ({ s: services[n], x, y }))
+        [
+          0,
+          46,
+          19,
+          '325,29 412,57 411,154 321,127 Z M435,166 436,74 497,97 502,184 Z M521,191 518,107 573,128 583,210',
+        ],
+        [1, 45, 82, '310,282 414,300 413,452 294,452 310,282 M442,305 513,318 525,452 445,452 442,305'],
+        [3, 65, 56, '238,101 575,207 555,327 249,270 165,329 147,239 238,101'],
+      ].map(([n, x, y, path]) => ({ s: services[n], x, y, path: 'M' + path + 'Z' }))
   if (!parts.length) return <Action href={links[8].href}>{links[8].title}</Action>
-  const { s, gallery, x, y } = parts[index]
+  const { s, gallery } = parts[index]
   const example = projects.find(
     (p) => !p.visual && p !== building && p.serviceIds.includes(s.id) && p.photo,
   )
@@ -145,13 +150,40 @@ export default function PhotoExplorer({
         </div>
         <div className="viewer">
           <div>
+            {product && canOpen && (
+              <div className="conceptSwitch productSwitch">
+                <button onClick={open}>
+                  <Icon name="cube" />
+                  {assembly
+                    ? t('3D görünüş', '3D view')
+                    : t('3D profil · hissələrə ayır', '3D profile · explore the assembly')}
+                </button>
+              </div>
+            )}
             {product ? (
               <DetailLens key={s.id} photos={gallery} l={l} />
             ) : (
               <>
                 <div className="facadePhoto">
                   <Photo image={building.photo} sizes="(max-width: 900px) 100vw, 60vw" />
-                  <span className="focusRing" style={{ left: x + '%', top: y + '%' }} />
+                  <svg
+                    className="tracing"
+                    viewBox="0 0 800 452"
+                    preserveAspectRatio="none"
+                    aria-hidden="true"
+                  >
+                    {parts.map((p, i) => (
+                      <path
+                        key={p.s.id}
+                        d={p.path}
+                        data-active={index === i}
+                        onPointerEnter={(e) => {
+                          if (e.pointerType === 'mouse') set(i)
+                        }}
+                        onClick={() => set(i)}
+                      />
+                    ))}
+                  </svg>
                   {parts.map((p, i) => (
                     <button
                       key={p.s.id}
@@ -159,6 +191,9 @@ export default function PhotoExplorer({
                       aria-label={p.s.label}
                       aria-pressed={i === index}
                       style={{ left: p.x + '%', top: p.y + '%' }}
+                      onPointerEnter={(e) => {
+                        if (e.pointerType === 'mouse') set(i)
+                      }}
                       onClick={() => set(i)}
                     >
                       <Icon name={i === index ? 'minus' : 'plus'} />
@@ -171,13 +206,11 @@ export default function PhotoExplorer({
                 </div>
               </>
             )}
-            {canOpen && (
+            {!product && canOpen && (
               <div className="conceptSwitch">
                 <button onClick={open}>
                   <Icon name="cube" />
-                  {product && assembly
-                    ? t('3D görünüş', '3D view')
-                    : t('Konseptual 3D görünüş', 'Conceptual 3D view')}
+                  {t('Konseptual 3D görünüş', 'Conceptual 3D view')}
                 </button>
               </div>
             )}
@@ -190,6 +223,7 @@ export default function PhotoExplorer({
               </button>
             ))}
             <div key={s.id} className="explanation" aria-live="polite">
+              {!product && <Photo image={s.photos[0]} sizes="350px" />}
               <p>{s.description || s.label}</p>
               {!product && example && (
                 <a href={example.path} className="example">

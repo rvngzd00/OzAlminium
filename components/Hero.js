@@ -3,7 +3,7 @@ import { useEffect, useRef, useState } from 'react'
 import { Icon, Photo, Action } from './ui'
 import { dual, number } from '../lib/shared'
 
-const interval = 6400
+const interval = 7200
 export default function Hero({ l, slides }) {
   const t = dual(l),
     [index, set] = useState(0),
@@ -15,37 +15,61 @@ export default function Hero({ l, slides }) {
     start = useRef()
   const count = slides.length
   const current = slides[index]
-  const copy = {
-    'other-20': [
-      t('İşığa açılan', 'Open to light.'),
-      t('məkanlar.', 'Framed by glass.'),
-      t(
-        'Alüminium pəncərə və qapılar, sürgülü sistemlər və şüşə arakəsmələr.',
-        'Explore aluminium windows, doors, sliding systems and glazed partitions.',
-      ),
-      t('Sistemləri araşdır', 'Explore systems'),
-      'solutions/aluminum-windows-and-doors',
-    ],
-    'sea-breeze-marina-village-71': [
-      t('Dəniz kənarında', 'By the water.'),
-      t('memarlıq.', 'Marina Village.'),
-      t(
-        'Sea Breeze Marina Village layihəsinin fasadlarını və memarlıq detallarını kəşf edin.',
-        'Explore the façades and architectural details of Sea Breeze Marina Village.',
-      ),
-      t('Layihəni kəşf et', 'Explore project'),
-      'projects/sea-breeze-marina-village',
-    ],
-  }[current.id] || [
-    t('Memarlıqda dəqiqlik.', 'Precision in form.'),
-    t('Detallarda güc.', 'Strength in detail.'),
-    t(
-      'Müasir memarlıq üçün alüminium fasad, pəncərə və qapı sistemləri.',
-      'Aluminium façades, windows and door systems for contemporary architecture.',
-    ),
-    t('Həlləri kəşf et', 'Explore solutions'),
-    'solutions',
-  ]
+  function chapter(id) {
+    switch (id) {
+      case 'other-20':
+        return [
+          t('İşığa açılan', 'Rooms of'),
+          t('məkanlar', 'light'),
+          t(
+            'Şəhərə yeni baxış üçün geniş şüşə səthlər, sürgülü sistemlər və alüminium çərçivələr.',
+            'Expansive glazing, sliding systems and aluminium frames open rooms to the city.',
+          ),
+          t('Sistemlərə bax', 'View systems'),
+          'solutions/aluminum-windows-and-doors',
+          t('Pəncərə və qapılar', 'Windows & doors'),
+        ]
+      case 'decorative-box-profiles-54':
+        return [
+          t('Profilin', 'Inside the'),
+          t('daxilində', 'profile'),
+          t(
+            'Alüminium profilləri müxtəlif bucaqlardan araşdırın və kəsiklərə yaxından baxın.',
+            'Turn a profile in your hands. Examine its cross-section and compare surface finishes.',
+          ),
+          t('3D görünüş', 'Explore in 3D'),
+          'interactive-lab/product-viewer#model',
+          t('Alüminium profillər', 'Aluminium profiles'),
+        ]
+      case 'sea-breeze-marina-village-71':
+        return [
+          t('Sahil', 'Coastal'),
+          t('memarlığı', 'architecture'),
+          t(
+            'Sea Breeze Marina Village layihəsinin fasadlarına və memarlıq detallarına yaxından baxın.',
+            'Look closer at the façades and architectural details of Sea Breeze Marina Village.',
+          ),
+          t('Layihəyə bax', 'View project'),
+          'projects/sea-breeze-marina-village',
+          t('Layihələr', 'Projects'),
+        ]
+      default:
+        return [
+          t('Alüminium', 'Aluminium'),
+          t('memarlığı', 'architecture'),
+          t(
+            'Müasir binalar üçün alüminium fasad, pəncərə və qapı sistemləri.',
+            'Façades, windows and doors in aluminium and glass for contemporary buildings.',
+          ),
+          t('Həlləri kəşf et', 'Explore solutions'),
+          'solutions',
+          t('Fasad sistemləri', 'Façade systems'),
+        ]
+    }
+  }
+  const copy = chapter(current.id)
+  const [loaded, preload] = useState([0])
+  const clock = useRef({ index: 0, left: interval })
   const running = visible && !paused && !focused && !holding && count > 1
   const move = (step) => set((i) => (i + step + count) % count)
   useEffect(() => {
@@ -68,10 +92,29 @@ export default function Hero({ l, slides }) {
     }
   }, [])
   useEffect(() => {
-    if (!running) return
-    const timer = setTimeout(() => set((i) => (i + 1) % count), interval)
+    const timer = setTimeout(
+      () => preload((previous) => [...new Set([...previous, index, (index + 1) % count])]),
+      400,
+    )
     return () => clearTimeout(timer)
+  }, [index, count])
+  useEffect(() => {
+    if (clock.current.index !== index) clock.current = { index, left: interval }
+    if (!running) return
+    const began = performance.now(),
+      tick = clock.current
+    const timer = setTimeout(() => set((i) => (i + 1) % count), tick.left)
+    return () => {
+      clearTimeout(timer)
+      tick.left = Math.max(0, tick.left - (performance.now() - began))
+    }
   }, [running, index, count])
+  const hover = {
+    onPointerEnter: (e) => {
+      if (e.pointerType === 'mouse') hold(true)
+    },
+    onPointerLeave: () => hold(false),
+  }
   return (
     <section
       ref={root}
@@ -99,64 +142,71 @@ export default function Hero({ l, slides }) {
           move(a.clientX > b.clientX ? 1 : -1)
       }}
     >
+      <link
+        rel="preload"
+        as="image"
+        fetchPriority="high"
+        imageSrcSet={slides[0].files
+          .filter((f) =>
+            f.name.endsWith(slides[0].files.some((x) => x.name.endsWith('avif')) ? 'avif' : 'webp'),
+          )
+          .map((f) => '/visuals/' + f.name + ' ' + f.width + 'w')
+          .join(', ')}
+        imageSizes="(max-width: 900px) 1100px, 100vw"
+      />
       {slides.map((slide, i) => (
         <div
           key={slide.id}
-          data-photo={slide.id}
           className={'vista ' + (i === index ? 'active' : '')}
+          data-photo={slide.id}
           aria-hidden={i !== index}
         >
-          <Photo image={slide} priority={i === 0} sizes="(max-width: 700px) 1100px, 100vw" />
+          {(i === index || loaded.includes(i)) && (
+            <Photo image={slide} priority={i === 0} eager sizes="(max-width: 900px) 1100px, 100vw" />
+          )}
         </div>
       ))}
       <div className="wrap heroInner">
         <div className="intro" aria-live={running ? 'off' : 'polite'}>
-          <span className="eyebrow">{t('9 illik təcrübə', '9 years of experience')}</span>
+          <span className="eyebrow">{t('Bakı, Azərbaycan', 'Baku, Azerbaijan')}</span>
           <h1 key={index}>
-            {copy[0]}
-            <em>{copy[1]}</em>
+            <span>{copy[0]}</span>{' '}
+            <span>
+              {copy[1]}
+              <b>.</b>
+            </span>
           </h1>
           <p key={current.id}>{copy[2]}</p>
-          <div className="actions" onMouseEnter={() => hold(true)} onMouseLeave={() => hold(false)}>
-            <Action href={'/' + l + '/' + copy[4]} icon="arrow">
+          <div className="actions" {...hover}>
+            <Action
+              href={'/' + l + '/' + copy[4]}
+              icon={current.id === 'decorative-box-profiles-54' ? 'cube' : 'up'}
+            >
               {copy[3]}
-            </Action>
-            <Action href={'/' + l + '/projects'} plain icon={false}>
-              {current.id === 'sea-breeze-marina-village-71'
-                ? t('Bütün layihələr', 'All projects')
-                : t('Layihələrə bax', 'View projects')}
             </Action>
           </div>
         </div>
         {count > 1 && (
-          <div className="controls between">
-            <div className="stepper">
-              {[-1, 1].map((n) => (
+          <div className="controls between" {...hover}>
+            <div className="previews progress" style={{ '--duration': interval + 'ms' }}>
+              {slides.map((slide, i) => (
                 <button
-                  key={n}
-                  className="circle"
-                  aria-label={n === 1 ? t('Növbəti', 'Next') : t('Əvvəlki', 'Previous')}
-                  onClick={() => move(n)}
+                  key={slide.id}
+                  aria-label={chapter(slide.id)[5]}
+                  aria-current={index === i}
+                  onClick={() => set(i)}
                 >
-                  <Icon name={n === 1 ? 'arrow' : 'back'} size={23} />
+                  <i>
+                    {i === index && <b style={{ animationPlayState: running ? 'running' : 'paused' }} />}
+                  </i>
+                  <Photo image={slide} sizes="76px" />
+                  <span>{chapter(slide.id)[5]}</span>
                 </button>
               ))}
+            </div>
+            <div className="stepper">
               <span>{number(index + 1)}</span>
-              <div className="progress" style={{ '--duration': interval + 'ms' }}>
-                {slides.map((s, i) => (
-                  <button
-                    key={s.id}
-                    aria-label={s.alt}
-                    aria-current={index === i}
-                    onClick={() => set(i)}
-                  >
-                    <i className={index > i ? 'filled' : ''}>
-                      {index === i && <b key={String(running)} className={running ? 'playing' : ''} />}
-                    </i>
-                  </button>
-                ))}
-              </div>
-              {number(count)}
+              <small>/　{number(count)}</small>
               <button
                 className="toggle"
                 aria-label={paused ? t('Davam et', 'Play') : t('Fasilə', 'Pause')}
@@ -167,11 +217,14 @@ export default function Hero({ l, slides }) {
               >
                 <Icon size={18} name={paused ? 'play' : 'pause'} />
               </button>
-            </div>
-            <div className="previews" onMouseEnter={() => hold(true)} onMouseLeave={() => hold(false)}>
-              {slides.map((s, i) => (
-                <button key={s.id} aria-current={i === index} aria-label={s.alt} onClick={() => set(i)}>
-                  <Photo image={s} sizes="115px" />
+              {[-1, 1].map((n) => (
+                <button
+                  key={n}
+                  className="circle"
+                  aria-label={n === 1 ? t('Növbəti', 'Next') : t('Əvvəlki', 'Previous')}
+                  onClick={() => move(n)}
+                >
+                  <Icon name={n === 1 ? 'arrow' : 'back'} size={23} />
                 </button>
               ))}
             </div>

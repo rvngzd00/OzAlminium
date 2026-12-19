@@ -1,4 +1,4 @@
-import { Action, Photo, Icon } from './ui'
+import { Action, Photo } from './ui'
 import { brief } from '../lib/shared'
 import { Index, Gallery } from './Index'
 import Lab from './Lab'
@@ -29,7 +29,7 @@ function Related({ items, title }) {
           {items.map((s) => (
             <a key={s.id} className="row" href={s.path}>
               {s.label || s.title}
-              <Icon name="up" />
+              {s.photos?.[0] && <Photo image={s.photos[0]} sizes="100px" />}
             </a>
           ))}
         </div>
@@ -46,7 +46,7 @@ function Detail({ item: r, data: d, l, t, path }) {
   return (
     <div className="wrap bottom">
       {service ? (
-        <div className="detail">
+        <div className="detail serviceCopy">
           <div>
             <span className="eyebrow">{r.group}</span>
             <p>
@@ -56,9 +56,13 @@ function Detail({ item: r, data: d, l, t, path }) {
                   'Details for this service are being prepared. Send us your project questions.',
                 )}
             </p>
-            <Action href={brief(l, r.id)}>{t('Layihə sorğusu', 'Project inquiry')}</Action>
           </div>
-          <Photo image={r.photos[0]} priority />
+          <div className="serviceInquiry">
+            <Action href={brief(l, r.id)}>{t('Layihə sorğusu', 'Project inquiry')}</Action>
+            <Action plain href={'/' + l + '/interactive-lab'}>
+              {d.nav[3]}
+            </Action>
+          </div>
         </div>
       ) : (
         <>
@@ -134,10 +138,10 @@ function Detail({ item: r, data: d, l, t, path }) {
 function Experience({ d, t, l, about = false }) {
   return (
     <section className="wrap experience section" id="company">
-      <div className="years">
-        <span>9</span>
-        {t('il təcrübə', 'years of experience')}
-      </div>
+      <figure className="composition">
+        <Photo image={d.services[0].photos[0]} priority={about} />
+        <Photo image={d.services[7].photos[0]} sizes="(max-width:700px) 36vw,18vw" />
+      </figure>
       <div>
         <span className="eyebrow">ÖZALUMINUM · {t('Bakı', 'Baku')}</span>
         <h2>
@@ -229,7 +233,7 @@ export function Body(ctx) {
         </section>
         {lab(4)}
         {selected}
-        <section className="panel section">
+        <section className="panel section materialStory">
           <div className="wrap detail">
             <Photo image={services[11].photos[0]} />
             <div>
@@ -244,7 +248,9 @@ export function Body(ctx) {
                 )}
               </p>
               <div className="actions">
-                <Action href={links[5].href}>{d.nav[5]}</Action>
+                <Action href={links[5].href + '#model'} icon="cube">
+                  {t('Profili 3D-də aç', 'Explore in 3D')}
+                </Action>
                 <Action plain href={links[6].href}>
                   {d.nav[6]}
                 </Action>
@@ -256,22 +262,48 @@ export function Body(ctx) {
         <Contact d={d} home />
       </>
     )
+  const isService = path.startsWith('solutions/')
+  const cover = isService && item.photos[0]
   const parent = path.includes('/') ? links.find((link) => link.path === path.split('/')[0]) : null
   return (
     <>
       <Reveal />
-      <div className="wrap lead">
-        <nav className="crumb" aria-label={t('Səhifə yolu', 'Breadcrumb')}>
-          <a href={'/' + l}>{d.nav[0]}</a>
-          {parent && (
-            <>
-              {' '}
-              / <a href={parent.href}>{parent.title}</a>
-            </>
-          )}{' '}
-          / {title}
-        </nav>
-        <h1>{title}</h1>
+      <div
+        className={
+          'wrap lead' + (isService ? ' serviceCover' : '') + (i > 3 && i < 7 ? ' toolLead' : '')
+        }
+      >
+        <div>
+          <nav className="crumb" aria-label={t('Səhifə yolu', 'Breadcrumb')}>
+            <a href={'/' + l}>{d.nav[0]}</a>
+            {parent && (
+              <>
+                {' '}
+                / <a href={parent.href}>{parent.title}</a>
+              </>
+            )}{' '}
+            / {title}
+          </nav>
+          <h1>{title}</h1>
+          {i === 1 && (
+            <p>
+              {t(
+                'Fasaddan interyerə qədər 18 həll. Binanız üçün uyğun sistemi tapın.',
+                'Browse 18 solutions for building envelopes, entrances and interiors.',
+              )}
+            </p>
+          )}
+          {i === 2 && (
+            <p>
+              {t(
+                'Yaşayış, ictimai və kommersiya məkanlarında tətbiq olunan həlləri araşdırın.',
+                'Explore how the systems come together in homes, public buildings and commercial spaces.',
+              )}
+            </p>
+          )}
+        </div>
+        {cover && <Photo image={cover} priority />}
+        {isService && !cover && <div className="sheetSample" aria-hidden="true" />}
       </div>
       {item && <Detail {...ctx} />}
       {i === 1 && (

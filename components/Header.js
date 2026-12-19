@@ -99,8 +99,8 @@ export default function Header({ l, path, links, groups, items }) {
             </button>
             {open === 'language' && <div>{locale}</div>}
           </div>
-          <Action href={'/' + l + '/contact'} icon="up">
-            {links[8].title}
+          <Action href={'/' + l + '/contact'} icon="phone">
+            {t('Əlaqə saxla', 'Get in touch')}
           </Action>
           <button
             className="mobile"

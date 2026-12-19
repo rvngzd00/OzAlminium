@@ -45,7 +45,15 @@ export function Partners({ logos, l }) {
   return (
     <section className="partners">
       <div className="wrap between">
-        <h2 className="eyebrow">{t('Tərəfdaşlarımız', 'Our partners')}</h2>
+        <div>
+          <h2>{t('Tərəfdaşlarımız', 'Our partners')}</h2>
+          <p>
+            {t(
+              'Fasad, profil və şüşə sistemləri üzrə əməkdaşlıq etdiyimiz brendlər.',
+              'The brands we work with on façades, profiles and glazing systems.',
+            )}
+          </p>
+        </div>
         <button
           onClick={() => pause(!paused)}
           aria-label={paused ? t('Davam et', 'Play partner logos') : t('Fasilə', 'Pause partner logos')}
@@ -86,12 +94,12 @@ export function Testimonials({ records, portrait, l }) {
       }}
     >
       <div>
-        <h2 className="eyebrow">{t('Müştəri rəyləri', 'Client reviews')}</h2>
+        <h2>{t('Müştəri rəyləri', 'Client reviews')}</h2>
         <Action href={'/' + l + '/contact?form=review#form'} plain>
           {t('Rəy yazın', 'Leave a review')}
         </Action>
       </div>
-      <div aria-live="polite">
+      <div className="reviewText" aria-live="polite">
         {records.map((r, i) => (
           <figure key={r.id} hidden={i !== index} lang={r.locale}>
             <div className="stars" role="img" aria-label={r.rating + ' / 5'}>

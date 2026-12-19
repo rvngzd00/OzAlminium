@@ -4,7 +4,7 @@ import { content } from '../lib/content.js'
 import fs from 'node:fs'
 const host = process.env.QA_URL || 'http://127.0.0.1:3110'
 const b = await chromium.launch({ channel: 'chrome' })
-const dir = 'reports/redesign'
+const dir = process.env.QA_DIR || 'reports/review'
 fs.mkdirSync(dir, { recursive: true })
 const p = await b.newPage({ viewport: { width: 1440, height: 900 }, hasTouch: true })
 const find = (s) => p.locator(s)
@@ -22,22 +22,23 @@ try {
   await capture('interior')
   await find('.toggle').click()
   const paused = await state()
-  await p.waitForTimeout(6650)
+  await p.waitForTimeout(7550)
   assert.equal(await state(), paused)
   await find('.previews button').last().click()
-  assert.equal(await state(), '03')
+  assert.equal(await state(), '04')
   await find('.stepper .circle').last().click()
   assert.equal(await state(), '01')
   await p.keyboard.press('ArrowLeft')
-  assert.equal(await state(), '03')
+  assert.equal(await state(), '04')
   await find('.progress button').first().click()
   await p.mouse.move(1, 1)
   await find('.toggle').click()
+  await p.mouse.move(2,2)
   await p.evaluate(() => {
     Object.defineProperty(document, 'hidden', { configurable: true, value: true })
     document.dispatchEvent(new Event('visibilitychange'))
   })
-  await p.waitForTimeout(6650)
+  await p.waitForTimeout(7550)
   assert.equal(await state(), '01')
   await p.evaluate(() => {
     delete document.hidden
@@ -134,7 +135,7 @@ try {
   assert.equal(await state(), '02')
   await p.emulateMedia({ reducedMotion: 'reduce' })
   await p.goto(host + '/en')
-  await p.waitForTimeout(6650)
+  await p.waitForTimeout(7550)
   assert.equal(await state(), '01')
   assert.equal(
     await find('.track>div')

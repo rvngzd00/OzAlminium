@@ -2,6 +2,7 @@
 import { useEffect, useRef, useState } from 'react'
 import { dual, types } from '../lib/shared'
 import { read, errors } from '../lib/validation'
+import { presentation, submitForm } from '../lib/api'
 import { Icon } from './ui'
 const siteKey = process.env.NEXT_PUBLIC_TURNSTILE_SITE_KEY
 const kinds = ['contact', 'project', 'review']
@@ -94,6 +95,10 @@ function Submission({ l, services, finishes, initial }) {
   const options = finishes.filter((f) => ids.includes(f.serviceId) && f.types.includes(+type))
   const busy = status === 'busy'
   const info = {
+    demo: t(
+      'Forma yoxlanıldı. Demo rejimində məlumat göndərilmir və saxlanılmır.',
+      'Validation passed. This demo did not send or save your information.',
+    ),
     busy: t('Göndərilir…', 'Sending…'),
     done: review
       ? t('Rəyiniz yoxlama üçün qəbul edildi.', 'Your review was received for moderation.')
@@ -150,27 +155,32 @@ function Submission({ l, services, finishes, initial }) {
       invalid(obj)
       return
     }
+    if (
+      files.length > (review ? 1 : 2) ||
+      files.some(
+        (f) => !['image/jpeg', 'image/webp', 'image/png'].includes(f.type) || f.size > 5 * 1024 * 1024,
+      )
+    )
+      return invalid({
+        attachments: t(
+          'Şəkillərin sayını, növünü və ölçüsünü yoxlayın.',
+          'Check the number, format and size of your images.',
+        ),
+      })
     warn({})
+    if (presentation) {
+      set('demo')
+      summary.current?.focus()
+      return
+    }
     set('busy')
     try {
       request.current ??=
         crypto.randomUUID?.() || Array.from(crypto.getRandomValues(new Uint32Array(4))).join('-')
       body.set('requestId', request.current)
-      const r = await fetch(review ? '/api/reviews' : '/api/inquiries', { method: 'POST', body })
-      const result = await r.json()
-      if (result.errors) {
-        invalid(result.errors)
-        return
-      }
-      set(
-        r.ok && result.id && result.status === (review ? 'pending-review' : 'received')
-          ? 'done'
-          : r.status === 429
-            ? 'limit'
-            : r.status === 403
-              ? 'spam'
-              : 'failed',
-      )
+      const result = await submitForm(body, review)
+      if (result.errors) return invalid(result.errors)
+      set(result.state)
     } catch {
       set('failed')
     } finally {
@@ -184,8 +194,19 @@ function Submission({ l, services, finishes, initial }) {
       className="fields"
       onSubmit={send}
       noValidate
-      onChange={() => (request.current = null)}
+      onChange={() => {
+        request.current = null
+        if (status === 'demo') set('')
+      }}
     >
+      {presentation && (
+        <p className="demoNotice">
+          {t(
+            'Demo rejimi · Məlumatlar yalnız cihazınızda yoxlanılır.',
+            'Demo mode · Your information is checked on this device only.',
+          )}
+        </p>
+      )}
       <input type="hidden" name="kind" value={kind} />
       <input type="hidden" name="locale" value={l} />
       <input name="website" tabIndex="-1" autoComplete="off" hidden />
@@ -350,10 +371,10 @@ function Submission({ l, services, finishes, initial }) {
             </label>
             {problem('consent')}
           </div>
-          {siteKey && <Challenge l={l} />}
+          {!presentation && siteKey && <Challenge l={l} />}
           <button type="submit" className="button" disabled={busy}>
-            {busy ? info.busy : t('Göndər', 'Send')}
-            <Icon name="send" />
+            {busy ? info.busy : presentation ? t('Formanı yoxla', 'Check form') : t('Göndər', 'Send')}
+            {!presentation && <Icon name="send" />}
           </button>
         </>
       )}

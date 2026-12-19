@@ -1,17 +1,17 @@
 :root {
-  --color-canvas: #edeae3;
-  --color-paper: #faf9f6;
-  --color-graphite: #172327;
+  --color-canvas: #eff1f2;
+  --color-paper: #fcfcfa;
+  --color-graphite: #101e2b;
   --color-slate: #53636b;
   --color-aluminium: #aeb8bc;
-  --color-blue: #112d39;
-  --color-copper: #914b2b;
+  --color-blue: #0e253e;
+  --color-copper: #92502d;
   --color-stone: #d8d1c6;
   --color-line: #dadbd7;
   --color-success: #2f6a54;
   --color-error: #a63d36;
-  --font-display: 'DM Sans', sans-serif;
-  --font-body: 'DM Sans', sans-serif;
+  --font-display: 'Onest', sans-serif;
+  --font-body: 'Onest', sans-serif;
   --font-serif: 'Source Serif 4', Georgia, serif;
   --font-technical: 'IBM Plex Mono', monospace;
   --space-1: 4px;

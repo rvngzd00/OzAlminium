@@ -17,7 +17,7 @@ const matrix = [
 ]
 const problems = [],
   log = []
-fs.mkdirSync('reports/redesign/screens', { recursive: true })
+fs.mkdirSync('reports/review/screens', { recursive: true })
 for (const engine of process.env.QA_FIREFOX ? [chromium, webkit, firefox] : [chromium, webkit]) {
   const b = await engine.launch(engine === chromium ? { channel: 'chrome' } : {})
   try {
@@ -81,7 +81,7 @@ for (const engine of process.env.QA_FIREFOX ? [chromium, webkit, firefox] : [chr
             await p.waitForTimeout(100)
             await p.screenshot({
               path:
-                'reports/redesign/screens/' + (path.split('/').at(-1) || 'home') + '-' + width + '.jpg',
+                'reports/review/screens/' + (path.split('/').at(-1) || 'home') + '-' + width + '.jpg',
               quality: 90,
             })
           }
@@ -93,5 +93,5 @@ for (const engine of process.env.QA_FIREFOX ? [chromium, webkit, firefox] : [chr
     await b.close()
   }
 }
-fs.writeFileSync('reports/redesign/responsive.json', JSON.stringify({ matrix, log, problems }, null, 2))
+fs.writeFileSync('reports/review/responsive.json', JSON.stringify({ matrix, log, problems }, null, 2))
 assert.equal(problems.length, 0)

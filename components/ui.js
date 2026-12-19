@@ -1,6 +1,8 @@
 import { dual, brief } from '../lib/shared'
 export function Icon({ name = 'arrow', size = 20 }) {
   const d = {
+    phone: 'M6 3H4Q2 3 3 8a19 19 0 0 0 13 13q5 1 5-1v-4l-5-2-2 2a16 16 0 0 1-6-6l2-2-2-5z',
+    grid: 'M3 3h7v7H3zM14 3h7v7h-7zM3 14h7v7H3zM14 14h7v7h-7z',
     pause: 'M8 5v14M16 5v14',
     play: 'M6 4v16l13-8z',
     full: 'M3 9V3h6m6 0h6v6M3 15v6h6m6 0h6v-6',
@@ -47,7 +49,12 @@ export function Logo({ l }) {
     </a>
   )
 }
-export function Photo({ image, priority = false, sizes = '(max-width: 700px) 100vw, 60vw' }) {
+export function Photo({
+  image,
+  priority = false,
+  eager = false,
+  sizes = '(max-width: 700px) 100vw, 60vw',
+}) {
   if (!image) return null
   const src = (format) =>
     image.files
@@ -64,7 +71,7 @@ export function Photo({ image, priority = false, sizes = '(max-width: 700px) 100
         src={'/visuals/' + image.files.find((f) => f.name.endsWith('webp')).name}
         srcSet={src('webp')}
         sizes={sizes}
-        loading={priority ? 'eager' : 'lazy'}
+        loading={priority || eager ? 'eager' : 'lazy'}
         fetchPriority={priority ? 'high' : 'auto'}
       />
     </picture>
@@ -74,7 +81,7 @@ export function Action({ href, children, plain = false, icon }) {
   return (
     <a className={plain ? 'textlink' : 'button'} href={href}>
       {children}
-      {icon !== false && <Icon name={icon || (plain ? 'arrow' : 'up')} />}
+      {icon && <Icon name={icon} />}
     </a>
   )
 }

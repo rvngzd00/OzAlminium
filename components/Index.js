@@ -81,7 +81,6 @@ export function Index({ l, records, groups, projects = false, compact = false })
               </div>
               <div className="between">
                 <h3>{p.title}</h3>
-                <Icon name="up" size={26} />
               </div>
               <p>{p.location}</p>
             </a>
@@ -91,13 +90,11 @@ export function Index({ l, records, groups, projects = false, compact = false })
         <div className="catalog">
           <figure>
             {active.photos[0] ? (
-              <Photo image={active.photos[0]} />
+              <Photo key={active.id} image={active.photos[0]} />
             ) : (
               <div className="emptyPhoto">{active.label}</div>
             )}
-            <figcaption className="mono">
-              {active.photos.length ? number(active.n) + ' / ' + active.group : active.group}
-            </figcaption>
+            <figcaption className="mono">{active.group}</figcaption>
           </figure>
           <div>
             {matches.map((s, i) => (
@@ -112,7 +109,7 @@ export function Index({ l, records, groups, projects = false, compact = false })
                   {s.label}
                   {!compact && <small>{s.group}</small>}
                 </span>
-                <Icon name="up" size={22} />
+                <Icon name="plus" size={22} />
               </a>
             ))}
           </div>
@@ -142,6 +139,20 @@ export function Gallery({ photos, l, visual }) {
       }}
     >
       <Photo key={index} image={photos[index]} priority sizes="95vw" />
+      {photos.length > 1 && (
+        <div className="filmstrip">
+          {photos.map((photo, i) => (
+            <button
+              key={photo.id}
+              aria-pressed={i === index}
+              aria-label={photo.alt}
+              onClick={() => set(i)}
+            >
+              <Photo image={photo} sizes="86px" />
+            </button>
+          ))}
+        </div>
+      )}
       <button
         className="enlarge"
         aria-label={t('Tam ekran', 'Full screen')}
